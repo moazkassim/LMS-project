@@ -1,0 +1,71 @@
+/* Owner: Amiirahesham | Issue: #31 */
+
+.assignment-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.assignment-list .item {
+    border-radius: var(--radius-sm);
+    padding: 9px 8px;
+}
+
+.assignment-list .item:hover {
+    background: var(--bg);
+}
+
+.assignment-list .badge {
+    align-self: center;
+}
+
+.assignment-list .tile img {
+    width: 11.666666030883789px;
+    height: 14.166666030883789px;
+    opacity: 1;
+    top: 3.33px;
+    left: 4.17px;
+    border-width: 1.46px;
+
+
+}
+
+.assignment-list .item > img,
+.assignment-list .chevron {
+    width: 16px;
+    height: 16px;
+    flex: none;
+    object-fit: contain;
+    color: var(--muted);
+}
+
+.item[data-status="not-submitted"] .tile{
+    background: var(--primary-soft);
+    color: var(--primary);
+}
+
+.item[data-status="submitted"] .tile {
+    background: var(--primary-soft);
+    color: var(--primary-dark);
+}
+
+.item[data-status="overdue"] .tile {
+    background: var(--coral-soft);
+    color: var(--danger);
+}
+
+.item[data-status="graded"] .tile {
+    background: var(--primary-soft);
+    color: var(--primary);
+}
+
+.item[data-status="overdue"] .badge {
+    background: var(--danger-soft);
+    color: var(--danger);
+}
+
+.item[data-status="graded"] .badge {
+    background: var(--teal-soft);
+    color: var(--text);
+}
