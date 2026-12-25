@@ -9,26 +9,52 @@
     <link href="../../css/admin.css" rel="stylesheet">
     <title>Admin Dashboard</title>
 </head>
-<body>
-    <div class="admin-layout">
-        <aside class="sidebar-placeholder">
-        Sidebar
-    </aside>
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
 
-    <div class="main-area">
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
 
-        <header class="navbar-placeholder">
-            Navbar
-        </header>
+        <main class="content">
+             <div class="page-head">
+                <h1>Campus overview</h1>
+                <p>Welcome back, Sam. Here’s what’s happening across Bright Campus.</p>
+             </div>
 
-        <main class="dashboard-content">
-            <h2>Campus overview</h2>
-            <p>Welcome back! Here's what's happening.</p>
+            <section class="grid cols-4">
 
+                <article class="card stat">
+                    <div class="tile"><img class="icon" src="../../assets/people tile@2x.png" alt="users"></div>
+                    <b>128</b>
+                    <strong>Total users</strong>
+                    <small>104 students . 18 staff . 6 admins</small>
+                </article>
+
+                <article class="card stat">
+                    <div class="tile teal"><img class="icon" src="../../assets/Vector.png" alt="vector"></div>
+                    <b>24</b>
+                    <strong>Total Courses</strong>
+                    <small> 18 published . 6 drafts</small>
+                </article>
+
+                <article class="card stat">
+                    <div class="tile coral"><img class="icon" src="../../assets/check tile.png" alt="check"></div>
+                    <b>246</b>
+                    <strong>Enrollments</strong>
+                    <small>12 awating approval</small>
+                </article>
+
+                <article class="card stat">
+                    <div class="tile amber"><img class="icon" src="../../assets/grid tile.png" alt="grid"></div>
+                    <b>128</b>
+                    <strong>Puplished</strong>
+                    <small>75% of the catalog</small>
+                </article>
+
+            </section>
         </main>
-
     </div>
 
-    </div>
+    <script type="module" src="../../js/pages/admin-dashboard.js"></script>
 </body>
 </html>
