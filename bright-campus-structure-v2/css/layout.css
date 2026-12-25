@@ -1,0 +1,24 @@
+/* Sidebar, top bar and page grid shared by every signed-in page. */
+body.app { display: flex; min-height: 100vh; }
+.sidebar { width: 232px; flex: none; background: var(--surface); padding: 24px 16px; display: flex; flex-direction: column; gap: 4px; position: sticky; top: 0; height: 100vh; }
+.brand { display: flex; align-items: center; gap: 10px; font: 800 18px var(--font-head); color: inherit; }
+.brand-mark { width: 34px; height: 34px; border-radius: 9px; background: var(--primary); color: #fff; display: grid; place-items: center; }
+.sidebar .label { font-size: 11px; font-weight: 600; letter-spacing: 1px; color: var(--muted); margin: 18px 0 14px; text-transform: uppercase; }
+.sidebar nav { display: flex; flex-direction: column; gap: 4px; }
+.sidebar nav a { display: flex; align-items: center; gap: 12px; height: 39px; padding: 0 12px; border-radius: var(--radius-sm); color: var(--muted); font-size: 13px; font-weight: 500; }
+.sidebar nav a.active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+.term { margin-top: auto; border: 1px solid var(--border); border-radius: 14px; padding: 12px; font-weight: 700; font-size: 13px; }
+.term small { display: block; font-size: 11px; letter-spacing: 1px; color: var(--muted); }
+.signout { display: flex; align-items: center; gap: 10px; border: 0; background: none; color: var(--primary); font: 600 13px var(--font); padding: 18px; cursor: pointer; }
+.main { flex: 1; min-width: 0; }
+.topbar { height: 68px; background: var(--surface); display: flex; align-items: center; gap: 16px; padding: 0 32px 0 38px; }
+.topbar strong { font: 700 16px var(--font-head); }
+.topbar .role { margin-left: auto; align-self: center; }
+.menu-toggle { border: 0; background: none; cursor: pointer; color: inherit; }
+.round { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--primary-soft); color: var(--primary); }
+.avatar { border-radius: 50%; background: var(--teal-soft); color: var(--text); width: 36px; height: 36px; }
+.content { padding: 28px 32px 40px; }
+body.collapsed .sidebar { width: 66px; padding-inline: 12px; }
+body.collapsed .sidebar :is(.brand span:last-child, .label, nav a span, .term, .signout span) { display: none; }
+body.collapsed .brand { margin-bottom: 24px; }
+body.collapsed .signout { margin-top: auto; padding-inline: 10px; }
