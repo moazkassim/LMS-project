@@ -3,32 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../../css/base.css" />
-    <link rel="stylesheet" href="../../css/layout.css" />
-    <link rel="stylesheet" href="../../css/components.css" />
-    <link href="../../css/admin.css" rel="stylesheet">
-    <title>Admin Dashboard</title>
+    <title>Admin Dashboard | Bright Campus</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
 </head>
-<body>
-    <div class="admin-layout">
-        <aside class="sidebar-placeholder">
-        Sidebar
-    </aside>
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
 
-    <div class="main-area">
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
 
-        <header class="navbar-placeholder">
-            Navbar
-        </header>
-
-        <main class="dashboard-content">
-            <h2>Campus overview</h2>
-            <p>Welcome back! Here's what's happening.</p>
-
+        <main class="content">
+            <!-- Admin dashboard content will be added here. -->
         </main>
-
     </div>
 
-    </div>
+    <script type="module" src="../../js/pages/admin-dashboard.js"></script>
 </body>
 </html>
