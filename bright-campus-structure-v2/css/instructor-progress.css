@@ -1,0 +1,38 @@
+/* Owner: 0xM0na | Issue: #16 */
+.progress-card {
+    padding: 14px;
+}
+.progress-actions {
+    align-items: flex-end;
+    gap: 8px;
+}
+.progress-menu {
+    position: relative;
+}
+.progress-menu > summary {
+    list-style: none;
+}
+.progress-menu > summary::-webkit-details-marker {
+    display: none;
+}
+.menu-panel {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    z-index: 1;
+    display: grid;
+    min-width: 240px;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+.empty-state {
+    padding: 32px 12px;
+    color: var(--muted);
+    text-align: center;
+}
+.questions-link {
+    margin-top: 16px;
+}
