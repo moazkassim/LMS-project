@@ -1,0 +1,16 @@
+.login { display: grid; grid-template-columns: 710px 1fr; min-height: 100vh; background: var(--surface); }
+.hero-panel { background: linear-gradient(100deg, var(--primary-dark), var(--primary) 85%); color: #fff; padding: 44px 56px; }
+.hero-panel p { color: #fff; }
+.hero-panel .brand { display: flex; align-items: center; gap: 10px; font: 800 18px var(--font-head); }
+.brand-mark { width: 34px; height: 34px; border-radius: 9px; background: #fff; color: var(--primary); display: grid; place-items: center; }
+.hero-panel .kicker { margin-top: 70px; font-size: 11px; font-weight: 600; letter-spacing: 1px; }
+.hero-panel h1 { font-size: 60px; margin: 24px 0 16px; line-height: 1.2; }
+.hero-panel .lead { font-size: 18px; max-width: 360px; }
+.hero-panel img { display: block; margin: 30px 0 45px 80px; }
+.hero-panel .foot { font-size: 11px; font-weight: 700; }
+.sign-in { padding: 122px 112px; display: flex; flex-direction: column; gap: 14px; max-width: 730px; }
+.sign-in h1 { font-size: 44px; margin-top: 8px; }
+.sign-in form { display: flex; flex-direction: column; gap: 18px; }
+.sign-in .btn { align-self: stretch; }
+.demo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.demo .btn { align-self: stretch; }
