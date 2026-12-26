@@ -1,0 +1,113 @@
+<!-- Owner: 0xM0na | Issue: #16 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student progress | Bright Campus</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/instructor-progress.css">
+</head>
+<body class="app">
+    <aside class="sidebar"></aside>
+
+    <div class="main">
+        <header class="topbar"></header>
+        <main class="content">
+            <section class="page-head">
+                <p class="eyebrow">Workspace</p>
+                <h1>Student progress</h1>
+                <p>Follow lesson completion and required assessments.</p>
+            </section>
+
+            <section class="card progress-card">
+                <div class="toolbar progress-toolbar">
+                    <label class="field search-field">
+                        Search
+                        <input type="search" placeholder="Search records...">
+                    </label>
+
+                    <div class="row progress-actions">
+                        <details class="progress-menu">
+                            <summary class="btn ghost"><i class="icon fa-solid fa-sliders"></i>Filter</summary>
+                            <div class="menu-panel">
+                                <label class="field">Course
+                                    <select>
+                                        <option value="">All courses</option>
+                                    </select>
+                                </label>
+                                <label class="field">Student
+                                    <select>
+                                        <option value="">All students</option>
+                                    </select>
+                                </label>
+                                <label class="field">Status
+                                    <select>
+                                        <option value="">All statuses</option>
+                                        <option value="on-track">On track</option>
+                                        <option value="needs-support">Needs support</option>
+                                    </select>
+                                </label>
+                            </div>
+                        </details>
+
+                        <details class="progress-menu">
+                            <summary class="btn ghost"><i class="icon fa-solid fa-chevron-down"></i>Sort</summary>
+                            <div class="menu-panel">
+                                <label class="field">Sort by
+                                    <select>
+                                        <option value="student">Student name</option>
+                                        <option value="course">Course</option>
+                                        <option value="lessons">Lessons completed</option>
+                                        <option value="assessments">Assessments passed</option>
+                                        <option value="status">Status</option>
+                                    </select>
+                                </label>
+                                <label class="field">Order
+                                    <select>
+                                        <option value="ascending">Ascending</option>
+                                        <option value="descending">Descending</option>
+                                    </select>
+                                </label>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <table class="progress-table">
+                    <thead>
+                        <tr>
+                            <th>Student ↑</th>
+                            <th>Course</th>
+                            <th>Lessons</th>
+                            <th>Assessments passed</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td colspan="5" class="empty-state">No student progress to display yet.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="table-foot">
+                    <span>Showing 0 of 0 students</span>
+                    <span class="badge">Page 1 of 1</span>
+                </div>
+            </section>
+
+            <a class="btn ghost questions-link" href="questions.html">
+                <i class="icon fa-regular fa-comment"></i>
+                Open student questions
+            </a>
+        </main>
+    </div>
+
+    <script type="module" src="../../js/pages/instructor-progress.js"></script>
+</body>
+</html>
