@@ -1,0 +1,120 @@
+<!-- Owner: 0xM0na | Issue: #15 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course builder</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+</head>
+<body class="app">
+    <aside class="sidebar"></aside>
+
+    <div class="main">
+        <header class="topbar"></header>
+        <main class="content">
+            <section class="page-head">
+                <p class="eyebrow">Design foundations</p>
+                <h1>Course builder</h1>
+                <p>Organize modules and lessons. Reorder content before students begin.</p>
+                <button class="btn" id="add-lesson" type="button"><i class="icon fa-solid fa-plus"></i>Add lesson</button>
+            </section>
+
+            <div class="alert success" id="message" hidden>
+                <i class="fa-solid fa-check"></i>
+            </div>
+
+            <section class="card">
+                <div class="row">
+                    <button class="btn soft" id="add-module" type="button"><i class="icon fa-solid fa-plus"></i>Add module</button>
+                    <button class="btn ghost" id="move-lesson" type="button"><i class="icon fa-solid fa-arrow-right"></i>Move last lesson up</button>
+                </div>
+
+                <div id="outline">
+                    <button class="item" type="button" data-type="module" id="module-1">
+                        <span class="tile"><i class="icon fa-solid fa-book-open"></i></span>
+                        <span class="text"><strong>01 · Design principles</strong><small>3 lessons</small></span>
+                        <span class="badge success">Published</span><i class="icon fa-solid fa-angle-right"></i>
+                    </button>
+                    <button class="item" type="button" data-type="module" id="module-2">
+                        <span class="tile"><i class="icon fa-solid fa-book-open"></i></span>
+                        <span class="text"><strong>02 · Layout essentials</strong><small>4 lessons</small></span>
+                        <span class="badge success">Published</span><i class="icon fa-solid fa-angle-right"></i>
+                    </button>
+                    <button class="item" type="button" data-type="module" id="module-3">
+                        <span class="tile"><i class="icon fa-solid fa-book-open"></i></span>
+                        <span class="text"><strong>03 · Design in practice</strong><small>2 lessons</small></span>
+                        <i class="icon fa-solid fa-angle-right"></i>
+                    </button>
+                    <button class="item" type="button" data-type="lesson" id="lesson-1">
+                        <span class="tile"><i class="icon fa-solid fa-play"></i></span>
+                        <span class="text"><strong>Visual hierarchy</strong><small>Lesson · 14 min</small></span>
+                        <i class="icon fa-solid fa-angle-right"></i>
+                    </button>
+                    <button class="item" type="button" data-type="lesson" id="lesson-2">
+                        <span class="tile"><i class="icon fa-regular fa-clock"></i></span>
+                        <span class="text"><strong>Module checkpoint</strong><small>Checkpoint · 20 min</small></span>
+                        <i class="icon fa-solid fa-angle-right"></i>
+                    </button>
+                </div>
+            </section>
+
+            <form class="card editor" id="module-form">
+                <h2>Module details</h2>
+                <div class="form-grid">
+                    <label class="field">Module title<input name="title" required></label>
+                    <label class="field">Order<input name="order" type="number" required></label>
+                    <label class="field wide">Description<textarea name="description"></textarea></label>
+                </div>
+                <div class="row form-actions">
+                    <button class="btn" id="save-module" type="button">Save module</button>
+                    <button class="btn ghost" id="cancel-module" type="button">Cancel</button>
+                    <div class="edit-actions" id="module-edit-actions" hidden>
+                        <button class="btn ghost" id="move-module" type="button">Move module earlier</button>
+                        <button class="btn danger" id="delete-module" type="button">Delete module</button>
+                    </div>
+                </div>
+            </form>
+
+            <form class="card editor" id="lesson-form">
+                <h2>Lesson details</h2>
+                <div class="form-grid">
+                    <label class="field">Title<input name="title" required></label>
+                    <label class="field">Module<select name="module"></select></label>
+                    <label class="field wide">Description<textarea name="description"></textarea></label>
+                    <label class="field">Duration (minutes)<input name="duration" type="number"></label>
+                    <label class="field">Order in module<input name="order" type="number"></label>
+                </div>
+                <h2>Resources and lesson content</h2>
+                <div class="form-grid">
+                    <label class="field">Video URL<input name="video" type="url"></label>
+                    <label class="field">PDF URL<input name="pdf" type="url"></label>
+                    <label class="field wide">External links<input name="links" type="url"></label>
+                    <label class="field wide">Text content<textarea name="content"></textarea></label>
+                </div>
+                <div class="row form-actions">
+                    <button class="btn" id="save-lesson" type="button">Save lesson</button>
+                    <button class="btn ghost" id="cancel-lesson" type="button">Cancel</button>
+                    <button class="btn danger" id="delete-lesson" type="button" hidden>Delete lesson</button>
+                </div>
+            </form>
+
+            <section class="card confirm" id="delete-confirm" hidden>
+                <h2>Delete item?</h2>
+                <div class="alert warning">
+                    <i class="icon fa-solid fa-flag"></i>
+                    <div><strong>Review course removal</strong><p>This item will be removed from the course outline.</p></div>
+                </div>
+                <div class="row form-actions">
+                    <button class="btn ghost" id="cancel-delete" type="button">Cancel</button>
+                    <button class="btn danger" id="confirm-delete" type="button">Delete item</button>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
