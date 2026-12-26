@@ -1,1 +1,163 @@
-<!-- Owner: reemmustaffa | Issue: #9 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Bright Campus</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+</head>
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+
+        <main class="content">
+
+             <div class="page-head">
+                <div class="eyebrow">WINTER TERM  /  ADMIN WORKSPACE</div>
+                <h1>Campus overview</h1>
+                <p>Welcome back, Sam. Here’s what’s happening across Bright Campus.</p>
+             </div>
+
+            <section class="grid cols-4">
+
+                <article class="card stat">
+                    <div class="tile"><img class="icon" style="width: 30px;height: 30px;" src="../../assets/users.png" alt="users"></div>
+                    <b>128</b>
+                    <strong>Total users</strong>
+                    <small>104 students . 18 staff . 6 admins</small>
+                </article>
+
+                <article class="card stat">
+                    <div class="tile teal"><img class="icon" src="../../assets/campus.png" alt="campus"></div>
+                    <b>24</b>
+                    <strong>Total Courses</strong>
+                    <small> 18 published . 6 drafts</small>
+                </article>
+
+                <article class="card stat">
+                    <div class="tile coral"><img class="icon" src="../../assets/check.png" alt="check"></div>
+                    <b>246</b>
+                    <strong>Enrollments</strong>
+                    <small>12 awating approval</small>
+                </article>
+
+                <article class="card stat">
+                    <div class="tile amber"><img class="icon" src="../../assets/grid.png" alt="grid"></div>
+                    <b>128</b>
+                    <strong>Puplished</strong>
+                    <small>75% of the catalog</small>
+                </article>
+
+            </section>
+
+            <section style="margin-top: 20px;">
+                 <article class="card">
+                <h2>Enrollments by Course</h2>
+            <div class="stack">
+
+                <div>
+                    <div class="bar-row">
+                        <span>Web Development</span>
+                        <div class="progress">
+                            <i style="--value: 85%"></i>
+                        </div>
+                        <b>85</b>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="bar-row">
+                        <span>UI/UX Design</span>
+                        <div class="progress">
+                            <i style="--value: 65%"></i>
+                        </div>
+                        <b>65</b>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="bar-row">
+                        <span>Data Science</span>
+                        <div class="progress">
+                            <i style="--value: 45%"></i>
+                        </div>
+                        <b>45</b>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="bar-row">
+                        <span>Digital Marketing</span>
+                        <div class="progress">
+                            <i style="--value: 30%"></i>
+                        </div>
+                        <b>30</b>
+                    </div>
+                </div>
+
+            </div>
+        </article>    
+    </section>
+
+        <section class="grid cols-2" style="margin-top: 20px;">
+            <article class="card">
+                <h2>Recent Activity</h2>
+
+                <div class="stack">
+
+                    <div class="item">
+                        <div class="tile"><img class="icon" src="../../assets/campus.png" alt="group"></div>
+                        <div class="text">
+                        <strong>Leah Brooks edited Design Foundations</strong>
+                        <small>Today · 9:20 AM</small>
+                    </div>
+                    </div>
+                    <div class="item">
+                        <div class="tile"><img class="icon" style="width: 30px;height: 30px;" src="../../assets/users.png" alt="users"></div>
+                        <div class="text">
+                        <strong>Enrollment request from Maya Chen</strong>
+                        <small>Today · 8:42 AM</small>
+                    </div>
+                    </div>
+
+                </div>
+
+            </article>
+            <article class="card">
+                <h2>Common tasks</h2>
+
+                <div class="stack">
+
+                    <div class="item">
+                        <div class="tile"><img class="icon" src="../../assets/plus.png" alt="plus"></div>
+                        <div class="text">
+                        <strong>Create a course</strong>
+                        <small>Set dates, capacity and teaching team</small>
+                    </div>
+                    </div>
+                    <div class="item">
+                        <div class="tile"><img class="icon"  src="../../assets/Bell.png" alt="Notification"></div>
+                        <div class="text">
+                        <strong>Publish an announcement</strong>
+                        <small>Share a campus-wide update</small>
+                    </div>
+                    </div>
+
+                </div>
+            </article>
+        </section>
+        </main>
+    </div>
+
+    <script type="module" src="../../js/pages/admin-dashboard.js"></script>
+</body>
+</html>
