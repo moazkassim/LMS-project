@@ -1,13 +1,3 @@
-body.app {
-    min-width: 0;
-}
-.icon {
-    display: inline-grid;
-    place-items: center;
-    font-size: 15px;
-    line-height: 1;
-    stroke: none;
-}
 .builder {
     margin-bottom: 16px;
 }
@@ -72,17 +62,6 @@ body.app {
     height: 15px;
     color: var(--muted);
 }
-.header-btn {
-    width: 34px;
-    height: 34px;
-    border: 0;
-    padding: 0;
-    cursor: pointer;
-}
-.header-btn .icon {
-    width: 17px;
-    height: 17px;
-}
 .editor,.confirm {
     margin-top: 16px;
 }
@@ -103,62 +82,4 @@ body.app {
 }
 .confirm .alert {
     margin-top: 12px;
-}
-@media (max-width: 760px) {
-    body.app {
-        display: block;
-    }
-    .sidebar {
-        position: static;
-        width: 100%;
-        height: auto;
-        padding: 14px 18px;
-    }
-    .sidebar .label,
-    .sidebar .term,
-    .sidebar .signout {
-        display: none;
-    }
-    .sidebar nav {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        margin-top: 12px;
-    }
-    .sidebar nav a {
-        gap: 8px;
-        padding-inline: 8px;
-        font-size: 12px;
-    }
-    .topbar {
-        height: 56px;
-        padding-inline: 18px;
-    }
-    .content {
-        padding: 22px 18px 32px;
-    }
-    .form-grid {
-        grid-template-columns: 1fr;
-    }
-}
-@media (max-width: 440px) {
-    .topbar {
-        gap: 10px;
-    }
-    .topbar strong {
-        font-size: 14px;
-    }
-    .topbar .role {
-        margin-left: auto;
-    }
-    .actions {
-        align-items: stretch;
-    }
-    .actions .btn {
-        flex: 1;
-        padding-inline: 8px;
-        font-size: 11px;
-    }
-    .course-item .badge {
-        display: none;
-    }
 }
