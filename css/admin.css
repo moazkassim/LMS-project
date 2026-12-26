@@ -1,22 +1,17 @@
-h1{
-    color:var(--text);
+.admin-dashboard .page-head h1 {
+    color: var(--text);
     margin-bottom: 5px;
 }
-.section-spaced {
+
+.admin-dashboard .section-spaced {
     margin-top: 20px;
 }
-.toolbar .field select {
-    min-width: 145px;
-    min-height: 40px;
-    padding: 8px 12px;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-sm);
-    background: var(--surface);
-    color: var(--text);
-    font: 400 13px var(--font);
-}
 
-.icon-lg {
+.admin-dashboard .icon-lg {
     width: 30px;
     height: 30px;
 }
+.admin-dashboard .section-spaced {
+    margin-top: 20px;
+}
+
