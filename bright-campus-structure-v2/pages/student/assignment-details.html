@@ -1,0 +1,143 @@
+
+<!-- Owner: Amiirahesham | Issue: #31-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Details | Bright Campus</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/student.css">
+    <link rel="stylesheet" href="../../css/stdAs.css">
+</head>
+<body class="app">
+
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+
+        <main class="content">
+
+            <a href="./assignments.html" class="link back-link">All assignments</a>
+
+            <section class="page-head" aria-labelledby="page-title">
+                <p class="eyebrow">ASSIGNMENT / DESIGN &amp; DEVELOPMENT</p>
+                <h1 id="page-title">Hierarchy critique</h1>
+                <p>Due Dec 28, 2026 at 5:00 PM · 100 marks</p>
+            </section>
+
+            <div class="stack">
+
+
+                <section class="card stack" aria-labelledby="instructions-heading">
+                    <h2 id="instructions-heading">Instructions</h2>
+
+                    <p>
+                        Choose a page you use often. Explain what draws attention first,
+                        how layout supports reading order, and one change that would
+                        make the action clearer.
+                    </p>
+
+                    <a href="#rubric" class="item">
+                        <span class="tile" aria-hidden="true">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <path d="M14 2v6h6M8 13h8M8 17h6"></path>
+                            </svg>
+                        </span>
+
+                        <span class="text">
+                            <strong>Assessment rubric</strong>
+                            <small>Criteria and scoring · 4 categories</small>
+                        </span>
+
+                        <svg class="icon chevron" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m9 18 6-6-6-6"></path>
+                        </svg>
+                    </a>
+                </section>
+
+
+                <section class="card stack" aria-labelledby="submission-heading">
+                    <h2 id="submission-heading">Your submission</h2>
+
+                    <div class="row" role="tablist" aria-label="Submission type">
+                        <button class="btn soft"
+                                id="text-mode-btn"
+                                type="button"
+                                role="tab"
+                                aria-selected="true"
+                                aria-controls="text-answer-field">
+                            Text answer
+                        </button>
+
+                        <button class="btn ghost"
+                                id="url-mode-btn"
+                                type="button"
+                                role="tab"
+                                aria-selected="false"
+                                aria-controls="url-answer-field">
+                            URL answer
+                        </button>
+                    </div>
+
+                    <div class="alert error" id="submission-message" role="alert" hidden>
+                        <strong id="submission-message-text"></strong>
+                    </div>
+
+                    <form class="stack" id="submission-form" novalidate>
+
+                        <div class="field" id="text-answer-field" role="tabpanel"
+                             aria-labelledby="text-mode-btn">
+                            <label for="response-text">Your response</label>
+                            <textarea
+                                id="response-text"
+                                name="responseText"
+                                placeholder="Write a short response..."></textarea>
+                        </div>
+
+                        <div class="field" id="url-answer-field" role="tabpanel"
+                             aria-labelledby="url-mode-btn" hidden>
+                            <label for="response-url">Submission URL</label>
+                            <input
+                                type="url"
+                                id="response-url"
+                                name="responseUrl"
+                                placeholder="https://example.com/your-work">
+                        </div>
+
+                        <button class="btn ghost" id="sample-response-btn" type="button">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <path d="M14 2v6h6M8 13h8M8 17h6"></path>
+                            </svg>
+                            Use sample response
+                        </button>
+
+                        <button class="btn" id="submit-assignment-btn" type="submit" disabled>
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                            Submit assignment
+                        </button>
+
+                    </form>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="../../js/pages/student-assignment-details.js"></script>
+</body>
+</html>
+```

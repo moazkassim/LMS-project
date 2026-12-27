@@ -1,0 +1,14 @@
+/* Only for the student pages that need something special. */
+.hero { display: flex; justify-content: space-between; align-items: center; min-height: 214px; padding: 26px; border-radius: var(--radius); background: linear-gradient(110deg, var(--primary-dark), var(--primary)); color: #fff; margin-bottom: 22px; }
+.hero p { color: #fff; font-size: 16px; margin: 6px 0 14px; }
+.hero .eyebrow { color: #fff; font-size: 11px; margin: 0 0 8px; }
+.hero h1 { font-size: 40px; }
+.hero img { width: 210px; margin-right: 80px; }
+.hero .btn { background: #fff; color: var(--primary); }
+.video { height: 205px; border-radius: var(--radius-sm); background: var(--primary-dark); display: grid; place-content: center; justify-items: center; gap: 8px; color: #fff; font-size: 12px; margin-bottom: 16px; }
+.video .btn { background: #fff; color: var(--primary); justify-self: center; }
+.certificate { background: var(--primary-soft); text-align: center; padding: 32px; }
+.certificate > * { margin: 8px auto; }
+.certificate h2 { font-size: 30px; color: var(--primary-dark); }
+.q-nav { display: flex; gap: 8px; margin-bottom: 10px; }
+.q-nav .btn { width: 36px; min-height: 36px; padding: 0; }

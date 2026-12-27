@@ -1,0 +1,119 @@
+<!-- Owner: Amiirahesham | Issue: #31 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S Assignments | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/student.css">
+    <link rel="stylesheet" href="../../css/stdAs.css">
+</head>
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+<div class="main" data-ignored="true">
+        <header class="topbar" id="topbar"></header>
+
+        <main class="content ">
+            <section class="page-head" aria-labelledby="page-title">
+                <div class="stack" data-ignored="true">
+                    <p class="eyebrow">ASSESSMENTS</p>
+                    <h1 id="page-title">Assignments</h1>
+                    <p class="text">Review instructions, send your work, and read instructor feedback.</p>
+                </div>
+            </section>
+
+            <section class="card">
+                <ul class="assignment-list" id="assignment-list">
+                    <li>
+                        <button class="item" type="button" data-id="1" data-status="not-submitted">
+                            <span class="tile" aria-hidden="true">
+                                <img src="../../assets/list.svg" alt="📃">
+                            </span>
+                            <span class="text">
+                                <strong data-field="title">Hierarchy critique</strong>
+                                <small data-field="meta">Design Foundations Due Dec 28 · 100 marks</small>
+                            </span>
+                            <div class="badge">Not submitted</div>
+                            <img src="../../assets/toRightArrow.svg" alt=">">
+                        </button>
+                    </li>
+                
+                    
+                    <li>
+                        <button class="item" type="button" data-id="1" data-status="submitted">
+                            <span class="tile" aria-hidden="true">
+                                <img src="../../assets/list.svg" alt="📃">
+                            </span>
+                            <span class="text">
+                                <strong data-field="title">CSS layout practice</strong>
+                                <small data-field="meta">Web Development · Due Jan 8 · 50 marks</small>
+                            </span>
+                            <div class="badge">Submitted</div>
+                            <img src="../../assets/toRightArrow.svg" alt=">">
+                        </button>
+                    </li>
+                
+                    <li>
+                        <button class="item" type="button" data-id="1"data-status="overdue">
+                            <span class="tile" aria-hidden="true">
+                                <img src="../../assets/list.svg" alt="📃">
+                            </span>
+                            <span class="text">
+                                <strong data-field="title">Typography audit</strong>
+                                <small data-field="meta">Design Foundations · Closed Dec 19 · 50 marks</small>
+                            </span>
+                            <div class="badge">overdue</div>
+                            <img src="../../assets/toRightArrow.svg" alt=">">
+                        </button>
+                    </li>
+                
+                    <li>
+                        <button class="item" type="button" data-id="1"data-status="graded">
+                            <span class="tile" aria-hidden="true">
+                                <img src="../../assets/graded.svg" alt="📃">
+                            </span>
+                            <span class="text">
+                                <strong data-field="title">Grid system exercise</strong>
+                                <small data-field="meta">Design Foundations · Evaluated Dec 21 · 46/50</small>
+                            </span>
+                            <div class="badge">graded</div>
+                            <img src="../../assets/toRightArrow.svg" alt=">">
+                        </button>
+                    </li>
+                
+
+                </ul>
+            </section>
+        </main>
+           
+
+    </div>
+        <template id="assignment-item-template">
+        <li>
+            <button class="item" type="button" data-status="not-submitted">
+                <span class="tile" data-field="tile" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 24 24">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <path d="M14 2v6h6M8 13h8M8 17h6"></path>
+                    </svg>
+                </span>
+                <span class="text">
+                    <strong data-field="title"></strong>
+                    <small data-field="meta"></small>
+                </span>
+                <span class="badge" data-field="badge"></span>
+                <img class="icon chevron" src="../../assets/" alt="icon">
+                   
+            </button>
+        </li>
+    </template>
+
+    <script type="module" src="../../js/pages/student-assignments.js"></script>
+</body>
+</html>
