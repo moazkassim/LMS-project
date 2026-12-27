@@ -1,0 +1,17 @@
+.admin-dashboard .page-head h1 {
+    color: var(--text);
+    margin-bottom: 5px;
+}
+
+.admin-dashboard .section-spaced {
+    margin-top: 20px;
+}
+
+.admin-dashboard .icon-lg {
+    width: 30px;
+    height: 30px;
+}
+.admin-dashboard .section-spaced {
+    margin-top: 20px;
+}
+

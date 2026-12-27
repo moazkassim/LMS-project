@@ -1,1 +1,107 @@
-<!-- Owner: reemmustaffa | Issue: #13 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Enrollments</title>
+
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/admin.css"> 
+</head>
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+
+        <main class="content">
+            <div class="page-head">
+                <div class="eyebrow">Workspace</div>
+                <h1>Enrollments</h1>
+                <p>Review enrollment requests and course availability..</p>
+             </div>
+
+             <div class="stack">
+                <section class="card ">
+
+                <div class="toolbar">
+
+                    <div class="field">
+                        <label for="courseSearch">Search</label>
+                        <input type="search" id="courseSearch" placeholder="⌕  Search records...">
+                    </div>
+
+                   <div class="row">
+                     <button class="btn ghost">
+                    <img src="../../assets/filter.png" alt="filter"> Filter
+                </button>
+
+                <button class="btn ghost">
+                    <img src="../../assets/down.png" alt="down"> Sort
+                </button>
+    </div>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student ↑</th>
+                            <th>Course</th>
+                            <th>Requested</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="courseTable">
+                        <tr>
+                    <td>Maya Chen</td>
+                    <td>Data Strorytelling</td>
+                    <td>Dec 23</td>
+                    <td>Pending approval</td>
+                </tr>
+
+                <tr>
+                    <td>Avery Morgan</td>
+                    <td>Design Foundations</td>
+                    <td>Dec 21</td>
+                    <td>Approved</td>
+                </tr>
+
+                <tr>
+                    <td>Elena Diaz</td>
+                    <td>Design Foundations</td>
+                    <td>Dec 22</td>
+                    <td>Pending approval</td>
+                </tr>
+
+                <tr>
+                    <td>Eli Center</td>
+                    <td>Web Development</td>
+                    <td>Dec 19</td>
+                    <td>Rejected</td>
+                </tr>
+                    </tbody>
+                </table>
+
+                <div class="table-foot">
+                    <span> Showing 1-4 of 4</span>
+                    <button class="btn soft">Page 1 of 1</button>
+                </div>
+
+             </section>
+             
+             <button class="btn ghost">
+            <img src="../../assets/filter.png" alt="filter">
+            Filter: Data Storytelling
+        </button>
+             </div>
+        </main>
+    </div>
+    
+</body>
+</html>

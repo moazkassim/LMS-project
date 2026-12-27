@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Course</title>
+
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/admin.css"> 
+</head>
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+
+        <main class="content">
+            <a href="courses.html" class="link" style="margin-bottom: 18px;">← Back</a>
+
+            <div class="page-head">
+                <div class="eyebrow">COURSE MANAGEMENT</div>
+                <h1>Edit course</h1>
+                <p>Add catalog information, dates and teaching permissions.</p>
+            </div>
+
+            <form class="stack">
+                <section class="card stack">
+                    <h3>Course information</h3>
+                    <div class="form-grid">
+
+                        <div class="field">
+                            <label for="title">Title</label>
+                            <input type="input" id="title" name="title" placeholder="Enter course title..." required>
+                        </div>
+
+                        <div class="field">
+                            <label for="category">Category</label>
+                            <select id="category" name="category" required>
+                                <option value="">Select Category</option>
+                                <option value="design">Design</option>
+                                <option value="programming">Programming</option>
+                                <option value="business">Business</option>
+                            </select>
+                        </div>
+
+                        <div class="field wide">
+                            <label for="description">Description</label>
+                            <textarea style="resize: none;" id="description" name="description" rows="4" placeholder="Write course description..."></textarea>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section class="card stack">
+                    <h3>Teaching team and dates</h3>
+
+                    <div class="form-grid">
+
+                        <div class="field">
+                            <label for="instructor">Instructor</label>
+                            <select id="instructor" name="instructor">
+                                <option value="">Select Instructor</option>
+                                <option value="leah">Leah Brooks</option>
+                                <option value="john">John Smith</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="assistant">Teaching assistants</label>
+                            <select id="assistant" name="assistant">
+                                <option value="">Select assistant</option>
+                                <option value="noah">Noah Patel</option>
+                                <option value="sara">Sara Ahmed</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="capacity">Capacity</label>
+                            <input id="capacity" type="number" name="capacity" min="1" placeholder="Enter capacity">
+                        </div>
+
+                        <div class="field">
+                            <label for="image">Course image URL</label>
+                            <input type="url" id="image" name="image" placeholder="https://example.com/image.png">
+                        </div>
+
+                        <div class="field">
+                            <label for="start-date">Start date</label>
+                            <input type="date" id="start-date" name="start-date">
+                        </div>
+
+                        <div class="field">
+                            <label for="end-date">End date</label>
+                            <input type="date" id="end-date" name="end-date">
+                        </div>
+
+                        <div class="field wide">
+                            <label for="permission">TA grading permission</label>
+                            <select id="permission" name="permission">
+                                <option value="off">Off - Feedback only</option>
+                                <option value="on">Enable - TAs my propose grades</option>
+                            </select>
+                        </div>
+
+                    </div>
+                </section>
+
+                <div class="row">
+                    <button type="submit" class="btn">
+                        <img  src="../../assets/true.png" alt="check">
+                        Save changes
+                    </button>
+
+                    <a href="courses.html" class="btn ghost">Cancel</a>
+                </div>
+                <div class="row">
+                    <button type="submit" class="btn soft">
+                        Publish Course
+                    </button>
+                    <button type="submit" class="btn ghost">
+                        Unpublish Course
+                    </button>
+
+                </div>
+            </form>
+
+        </main>
+    </div>
+</body>
+</html>

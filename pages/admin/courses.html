@@ -1,1 +1,114 @@
-<!-- Owner: reemmustaffa | Issue: #12 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Courses</title>
+
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/admin.css"> 
+</head>
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+
+        <main class="content">
+            <div class="page-head">
+                <div class="eyebrow">Workspace</div>
+                <h1>Courses</h1>
+                <p>Manage publishing, capacity, dates and teaching permissions.</p>
+                <button class="btn">+ Create Course</button>
+             </div>
+
+             <section class="card">
+
+                <div class="toolbar">
+
+                    <div class="field">
+                        <label for="courseSearch">Search</label>
+                        <input type="search" id="courseSearch" placeholder="⌕  Search records...">
+                    </div>
+
+                   <div class="row">
+
+        <div class="field">
+            <label>Filter</label>
+            <select id="courseFilter">
+                <option value="all">All Courses</option>
+                <option value="Published">Published</option>
+                <option value="Draft">Draft</option>
+                <option value="Archived">Archived</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label>Sort</label>
+            <select id="courseSort">
+                <option value="name-asc">Course Name (A-Z)</option>
+                <option value="name-desc">Course Name (Z-A)</option>
+                <option value="capacity-high">Highest Capacity</option>
+                <option value="capacity-low">Lowest Capacity</option>
+            </select>
+        </div>
+
+    </div>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Course ↑</th>
+                            <th>Instructor</th>
+                            <th>Capacity</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="courseTable">
+                        <tr>
+                    <td>Design Foundations</td>
+                    <td>Leah Brooks</td>
+                    <td>26 / 30</td>
+                    <td>Published</td>
+                </tr>
+
+                <tr>
+                    <td>Web Development Essentials</td>
+                    <td>Andre Ellis</td>
+                    <td>22 / 28</td>
+                    <td>Published</td>
+                </tr>
+
+                <tr>
+                    <td>Data Storytelling</td>
+                    <td>Priya Kapoor</td>
+                    <td>18 / 24</td>
+                    <td>Published</td>
+                </tr>
+
+                <tr>
+                    <td>User Research Studio</td>
+                    <td>Leah Brooks</td>
+                    <td>20 / 20</td>
+                    <td>Published</td>
+                </tr>
+                    </tbody>
+                </table>
+
+                <div class="table-foot">
+                    <span> Showing 1-4 of 4</span>
+                    <button class="btn soft">Page 1 of 1</button>
+                </div>
+             </section>
+        </main>
+    </div>
+    
+</body>
+</html>
