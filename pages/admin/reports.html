@@ -1,1 +1,152 @@
-<!-- Owner: reemmustaffa | Issue: #14 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Reports</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body class="app admin-dashboard">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+
+        <main class="content">
+
+             <div class="page-head">
+                <div class="eyebrow">CAMPUS ANALYTICS</div>
+                <h1>Reports</h1>
+                <p>Winter term users, courses, enrollments and assessment activity..</p>
+             </div>
+
+            <section class="grid cols-4">
+
+                <article class="card stat">
+                    <div class="tile"><img class="icon icon-lg"  src="../../assets/users.png" alt="users"></div>
+                    <b>128</b>
+                    <strong>Active users</strong>
+                    <small>104 students</small>
+                </article>
+
+                <article class="card stat">
+                    <div class="tile teal"><img class="icon" src="../../assets/campus.png" alt="campus"></div>
+                    <b>24</b>
+                    <strong>Courses</strong>
+                    <small> 18 published </small>
+                </article>
+
+                <article class="card stat">
+                    <div class="tile coral"><img src="../../assets/note.png" alt="note"></div>
+                    <b>246</b>
+                    <strong>Submissions</strong>
+                    <small>12 awaiting approval</small>
+                </article>
+
+                <article class="card stat">
+                    <div class="tile amber"><img src="../../assets/clock.png" alt="clock"></div>
+                    <b>128</b>
+                    <strong>Exam attempts</strong>
+                    <small>75% of the catalog</small>
+                </article>
+
+            </section>
+
+            <section class="section-spaced">
+                 <article class="card">
+                <h2>Enrollments by Course</h2>
+            <div class="stack">
+
+                <div>
+                    <div class="bar-row">
+                        <span>Web Development</span>
+                        <div class="progress">
+                            <i style="--value: 85%"></i>
+                        </div>
+                        <b>85</b>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="bar-row">
+                        <span>UI/UX Design</span>
+                        <div class="progress">
+                            <i style="--value: 65%"></i>
+                        </div>
+                        <b>65</b>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="bar-row">
+                        <span>Data Science</span>
+                        <div class="progress">
+                            <i style="--value: 45%"></i>
+                        </div>
+                        <b>45</b>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="bar-row">
+                        <span>Digital Marketing</span>
+                        <div class="progress">
+                            <i style="--value: 30%"></i>
+                        </div>
+                        <b>30</b>
+                    </div>
+                </div>
+
+            </div>
+        </article>    
+    </section>
+
+        <section class="section-spaced" >
+            <article class="card">
+                <h2>Report views</h2>
+
+                <div class="stack">
+
+                    <div class="item">
+                        <div class="tile"><img  src="../../assets/note.png" alt="note"></div>
+                        <div class="text">
+                        <strong>Assignment submissions</strong>
+                        <small>Submitted and missing by course</small>
+                    </div>
+                    </div>
+
+                    <div class="item">
+                        <div class="tile"><img  src="../../assets/clock.png" alt="clock"></div>
+                        <div class="text">
+                        <strong>Exams</strong>
+                        <small>Attempt counts and outcomes</small>
+                    </div>
+                    </div>
+
+                    <div class="item">
+                        <div class="tile"><img  src="../../assets/performance.png" alt="performance"></div>
+                        <div class="text">
+                        <strong>Student performance</strong>
+                        <small>Scores by course</small>
+                    </div>
+                    </div>
+
+                </div>
+
+            </article>
+            
+        </section>
+        </main>
+    </div>
+
+    <script type="module" src="../../js/pages/admin-dashboard.js"></script>
+</body>
+</html>
