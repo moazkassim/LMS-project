@@ -1,0 +1,83 @@
+/* Owner: Amiirahesham | Issue: #30  */
+
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.stack{
+    gap: 7px;
+}
+th[scope="col"] {
+background-color:#F7F7FC ;
+color: #5F5C76;
+
+}
+.table-head th:first-child {
+    border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+}
+
+.table-head th:last-child {
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+tr th {
+    width :262.5px;
+    height: 19px;
+    background-color: #fff;
+    font-family:var( --font);
+    font-weight: 600;
+    font-size: 13px;
+    line-height:19px ;
+    letter-spacing: 0%;
+    color:#1E1B39;
+}
+.search-wrapper {
+    position: relative;
+}
+
+.search-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-width: 1.17px;
+
+
+}
+
+.search-wrapper input {
+    padding-left: 40px;
+}
+.icon{
+width: 16px;
+height:16px;
+border-width: 1.24px;
+top: 3.54px;
+left: 3.54px;
+}
+.badge{
+    width: 99px;
+    height: 44px;
+    min-height: 44px;
+    border-radius: var(--radius-sm);
+    padding: 11px 16px;
+    opacity: 1;
+    background-color: var(--border);
+    font-family: var(--font);
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 19px;
+    letter-spacing: 0%;
+    color: var(--muted);
+}
+
+

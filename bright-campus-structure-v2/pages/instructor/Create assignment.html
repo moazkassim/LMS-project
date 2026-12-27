@@ -1,0 +1,112 @@
+<!-- Owner: Amiirahesham | Issue: # -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create assignment | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/instructor.css">
+</head>
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+
+        <main class="content">
+            <a class="link back-link" id="back-link" href="./assignments.html">Back</a>
+
+            <section class="page-head" aria-labelledby="page-title">
+                <p class="eyebrow">ASSESSMENT AUTHORING</p>
+                <h1 id="page-title">Create assignment</h1>
+                <p>Add a clear brief, due date and maximum mark.</p>
+            </section>
+
+            <form class="stack" id="create-assignment-form" novalidate>
+                <section class="card" aria-labelledby="details-heading">
+                    <h2 id="details-heading">Assignment details</h2>
+
+                    <div class="alert error" id="form-error" role="alert" hidden>
+                        <strong id="form-error-text"></strong>
+                    </div>
+
+                    <div class="form-grid">
+                        
+                        <div class="field">
+                            <label for="assignment-title">Title</label>
+                            <input
+                                id="assignment-title"
+                                name="title"
+                                type="text"
+                                placeholder="Visual balance study"
+                                required
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="assignment-deadline">Deadline</label>
+                            <input
+                                id="assignment-deadline"
+                                name="deadline"
+                                type="datetime-local"
+                                required
+                            >
+                        </div>
+
+                        <div class="field wide">
+                            <label for="assignment-description">Description</label>
+                            <textarea
+                                id="assignment-description"
+                                name="description"
+                                placeholder="Compare two pages and explain how layout affects reading order."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <div class="field">
+                            <label for="assignment-max-grade">Maximum grade</label>
+                            <input
+                                id="assignment-max-grade"
+                                name="maxGrade"
+                                type="number"
+                                min="1"
+                                step="1"
+                                placeholder="50"
+                                required
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="assignment-links">Reference links</label>
+                            <input
+                                id="assignment-links"
+                                name="referenceLinks"
+                                type="url"
+                                placeholder="https://resources.example/design-rubric"
+                            >
+                        </div>
+                    </div>
+                </section>
+
+                <div class="row">
+                    <button class="btn" id="save-assignment-btn" type="submit">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m5 12 5 5L20 7"></path>
+                        </svg>
+                        Save assignment
+                    </button>
+                    <a class="btn ghost" id="cancel-link" href="./assignments.html">Cancel</a>
+                </div>
+            </form>
+        </main>
+    </div>
+
+    <script type="module" src="../../js/pages/instructor-create-assignment.js"></script>
+</body>
+</html>
