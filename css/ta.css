@@ -1,0 +1,18 @@
+/* Owner: Amiirahesham | Issue: # 32*/
+
+.item-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.item .badge {
+    align-self: center;
+}
+
+.chevron {
+    width: 16px;
+    height: 16px;
+    color: var(--muted);
+}
