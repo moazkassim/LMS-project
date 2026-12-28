@@ -1,1 +1,102 @@
-<!-- Owner: reemmustaffa | Issue: #10 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Users</title>
+
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/admin.css"> 
+</head>
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+
+        <main class="content">
+            <div class="page-head">
+                <div class="eyebrow">Workspace</div>
+                <h1>Users</h1>
+                <p>Manage campus accounts, access and role assignments.</p>
+                <a href="craete-user.html" class="btn">+ Add User</a>
+             </div>
+
+             <section class="card">
+
+                <div class="toolbar">
+
+                    <div class="field">
+                        <label for="courseSearch">Search</label>
+                        <input type="search" id="courseSearch" placeholder="⌕  Search records...">
+                    </div>
+
+                   <div class="row">
+
+                <button class="btn ghost">
+                    <img src="../../assets/filter.png" alt="filter"> Filter
+                </button>
+
+                <button class="btn ghost">
+                    <img src="../../assets/down.png" alt="down"> Sort
+                </button>
+
+    </div>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name ↑</th>
+                            <th>Role</th>
+                            <th>Email</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="usersTable">
+                        <tr>
+                    <td>Maya Chen</td>
+                    <td>Student</td>
+                    <td>maya.chen@brightcampus.edu</td>
+                    <td>Active</td>
+                </tr>
+
+                <tr>
+                    <td>Leah Brooks</td>
+                    <td>Instructor</td>
+                    <td>leah.brooks@brightcampus.edu</td>
+                    <td>Active</td>
+                </tr>
+
+                <tr>
+                    <td>Noah Petal</td>
+                    <td>Teaching assistant</td>
+                    <td>noah.patel@brightcampus.edu</td>
+                    <td>Active</td>
+                </tr>
+
+                <tr>
+                    <td>Jordan Reed</td>
+                    <td>Student</td>
+                    <td>jordan.reed@brightcampus.edu</td>
+                    <td>inactive</td>
+                </tr>
+                    </tbody>
+                </table>
+
+                <div class="table-foot">
+                    <span> Showing 1-4 of 4</span>
+                    <button class="btn soft">Page 1 of 1</button>
+                </div>
+             </section>
+        </main>
+    </div>
+    
+</body>
+</html>
