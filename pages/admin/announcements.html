@@ -1,1 +1,90 @@
-<!-- Owner: reemmustaffa | Issue: Announcements -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Annoucements</title>
+
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/admin.css"> 
+</head>
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+
+        <main class="content">
+            <div class="page-head">
+                <div class="eyebrow">Workspace</div>
+                <h1>Announcements</h1>
+                <p>Write updates and publish them to everyone on campus.</p>
+                <a href="create-annoucement.html" class="btn">+ New Annoucement</a>
+             </div>
+
+             <section class="card">
+
+                <div class="toolbar">
+
+                    <div class="field">
+                        <label for="courseSearch">Search</label>
+                        <input type="search" id="courseSearch" placeholder="⌕  Search records...">
+                    </div>
+
+                   <div class="row">
+
+                <button class="btn ghost">
+                    <img src="../../assets/filter.png" alt="filter"> Filter
+                </button>
+
+                <button class="btn ghost">
+                    <img src="../../assets/down.png" alt="down"> Sort
+                </button>
+
+    </div>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Title ↑</th>
+                            <th>Audience</th>
+                            <th>Updated</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="usersTable">
+                        <tr>
+                    <td>Winter term calendar</td>
+                    <td>Everyone</td>
+                    <td>Dec 20</td>
+                    <td>Published</td>
+                </tr>
+
+                <tr>
+                    <td>Campus maintenance notice</td>
+                    <td>Everyone</td>
+                    <td>Dec 22</td>
+                    <td>Draft</td>
+                </tr>
+
+               
+                    </tbody>
+                </table>
+
+                <div class="table-foot">
+                    <span> Showing 1-2 of 2</span>
+                    <button class="btn soft">Page 1 of 1</button>
+                </div>
+             </section>
+        </main>
+    </div>
+    
+</body>
+</html>
