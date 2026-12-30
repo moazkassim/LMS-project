@@ -1,1 +1,109 @@
 <!-- Owner: 0xM0na | Issue: #19 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course catalog | Bright Campus</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/student.css">
+</head>
+<body class="app">
+    <aside class="sidebar"></aside>
+    <div class="main">
+        <header class="topbar"></header>
+        <main class="content">
+            <section class="page-head">
+                <p class="eyebrow">Explore campus</p>
+                <h1>Find your next course</h1>
+                <p>Browse published courses and build your next skill.</p>
+            </section>
+
+            <form class="card stack" id="course-filters">
+                <div class="grid cols-3">
+                    <label class="field">
+                        Search courses
+                        <input id="course-search" name="search" type="search" placeholder="Search by title or instructor">
+                    </label>
+                    <label class="field">
+                        Category
+                        <select id="course-category" name="category">
+                            <option value="">All categories</option>
+                            <option value="design">Design</option>
+                            <option value="analytics">Analytics</option>
+                            <option value="development">Development</option>
+                        </select>
+                    </label>
+                    <label class="field">
+                        Level
+                        <select id="course-level" name="level">
+                            <option value="">All levels</option>
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </label>
+                </div>
+                <div class="row">
+                    <button class="btn soft" type="button" id="filter-all">All</button>
+                    <button class="btn ghost" type="button" id="filter-analytics">Analytics</button>
+                </div>
+            </form>
+
+            <section class="grid cols-2" id="course-list">
+                <article class="card course" data-course-card>
+                    <img class="art" src="../../assets/course-design.png" alt="">
+                    <p class="eyebrow" data-field="category"></p>
+                    <h3 data-field="title"></h3>
+                    <small data-field="summary"></small>
+                    <div class="progress" data-field="progress"></div>
+                    <small data-field="completion"></small>
+                    <a class="btn soft" href="course.html">View details</a>
+                </article>
+                <article class="card course" data-course-card>
+                    <img class="art" src="../../assets/course-analytics.png" alt="">
+                    <p class="eyebrow" data-field="category"></p>
+                    <h3 data-field="title"></h3>
+                    <small data-field="summary"></small>
+                    <div class="progress" data-field="progress"></div>
+                    <small data-field="completion"></small>
+                    <a class="btn soft" href="course.html">View details</a>
+                </article>
+                <article class="card course" data-course-card>
+                    <img class="art" src="../../assets/course-development.png" alt="">
+                    <p class="eyebrow" data-field="category"></p>
+                    <h3 data-field="title"></h3>
+                    <small data-field="summary"></small>
+                    <div class="progress" data-field="progress"></div>
+                    <small data-field="completion"></small>
+                    <a class="btn soft" href="course.html">View details</a>
+                </article>
+                <article class="card course" data-course-card>
+                    <img class="art" src="../../assets/course-research.png" alt="">
+                    <p class="eyebrow" data-field="category"></p>
+                    <h3 data-field="title"></h3>
+                    <small data-field="summary"></small>
+                    <div class="progress" data-field="progress"></div>
+                    <small data-field="completion"></small>
+                    <a class="btn soft" href="course.html">View details</a>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <template id="course-card-template">
+        <article class="card course" data-course-card>
+            <img class="art" data-field="image" alt="">
+            <p class="eyebrow" data-field="category"></p>
+            <h3 data-field="title"></h3>
+            <small data-field="summary"></small>
+            <div class="progress" data-field="progress"></div>
+            <small data-field="completion"></small>
+            <a class="btn soft" href="course.html">View details</a>
+        </article>
+    </template>
+</body>
+</html>

@@ -1,1 +1,83 @@
 <!-- Owner: 0xM0na | Issue: #19 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course details | Bright Campus</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/student.css">
+</head>
+<body class="app">
+    <aside class="sidebar"></aside>
+    <div class="main">
+        <header class="topbar"></header>
+        <main class="content">
+            <a class="link" href="catalog.html">Back to catalog</a>
+            <section class="page-head">
+                <p class="eyebrow" id="course-category"></p>
+                <h1 id="course-title"></h1>
+                <p id="course-description"></p>
+            </section>
+
+            <div class="grid with-aside">
+                <section class="card">
+                    <img class="art large" src="../../assets/course-analytics.png" alt="">
+                    <h2>What you’ll learn</h2>
+                    <p id="course-learning-summary"></p>
+                    <div class="stack" id="course-modules">
+                        <div class="item">
+                            <span class="tile"><img class="icon" src="../../assets/book.svg" alt=""></span>
+                            <span class="text">
+                                <strong data-field="module-title"></strong>
+                                <small data-field="module-summary"></small>
+                            </span>
+                        </div>
+                        <div class="item">
+                            <span class="tile"><img class="icon" src="../../assets/book.svg" alt=""></span>
+                            <span class="text">
+                                <strong data-field="module-title"></strong>
+                                <small data-field="module-summary"></small>
+                            </span>
+                        </div>
+                    </div>
+                </section>
+
+                <aside class="card stack">
+                    <h2>Enrollment</h2>
+                    <span class="badge" id="course-availability"></span>
+                    <div class="item">
+                        <span class="tile"><img class="icon" src="../../assets/people.svg" alt=""></span>
+                        <span class="text">
+                            <strong id="course-instructor"></strong>
+                            <small>Course instructor</small>
+                        </span>
+                    </div>
+                    <div class="item">
+                        <span class="tile"><img class="icon" src="../../assets/clock.png" alt=""></span>
+                        <span class="text">
+                            <strong id="course-dates"></strong>
+                            <small>Course dates</small>
+                        </span>
+                    </div>
+                    <p id="course-enrollment-summary"></p>
+                    <button class="btn" type="button" id="enrollment-request">Request enrollment</button>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <template id="course-module-template">
+        <div class="item">
+            <span class="tile"><img class="icon" src="../../assets/book.svg" alt=""></span>
+            <span class="text">
+                <strong data-field="module-title"></strong>
+                <small data-field="module-summary"></small>
+            </span>
+        </div>
+    </template>
+</body>
+</html>
