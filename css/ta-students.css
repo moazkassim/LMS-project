@@ -1,0 +1,9 @@
+.summary-card {
+    min-height: 112px;
+}
+.panel {
+    min-height: 120px;
+}
+.data-list {
+    min-height: 48px;
+}
