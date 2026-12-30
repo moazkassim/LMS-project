@@ -1,1 +1,133 @@
 <!-- Owner: 0xM0na | Issue: #17 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support workspace | Bright Campus</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/ta.css">
+    <link rel="stylesheet" href="../../css/ta-students.css">
+</head>
+<body class="app collapsed">
+    <aside class="sidebar"></aside>
+    <div class="main">
+        <header class="topbar"></header>
+        <main class="content">
+            <section class="page-head">
+                <p class="eyebrow">Winter term / Teaching assistant space</p>
+                <h1>Support workspace</h1>
+                <p>Here’s where students in your assigned courses need help today.</p>
+            </section>
+
+            <div class="stack">
+                <section class="grid cols-3">
+                    <a class="card stat summary-card" href="reviews.html">
+                        <div class="row between">
+                            <span class="tile"><img class="icon" src="../../assets/list.svg" alt=""></span>
+                            <img class="icon chevron" src="../../assets/toRightArrow.svg" alt="">
+                        </div>
+                        <b id="pending-reviews-count"></b>
+                        <strong>Pending reviews</strong>
+                        <small id="pending-reviews-meta"></small>
+                    </a>
+                    <a class="card stat summary-card" href="questions.html">
+                        <div class="row between">
+                            <span class="tile coral"><img class="icon" src="../../assets/comment.svg" alt=""></span>
+                            <img class="icon chevron" src="../../assets/toRightArrow.svg" alt="">
+                        </div>
+                        <b id="unanswered-count"></b>
+                        <strong>Unanswered questions</strong>
+                        <small id="unanswered-meta"></small>
+                    </a>
+                    <a class="card stat summary-card" href="#student-support">
+                        <div class="row between">
+                            <span class="tile amber"><img class="icon" src="../../assets/flag.svg" alt=""></span>
+                            <img class="icon chevron" src="../../assets/toRightArrow.svg" alt="">
+                        </div>
+                        <b id="support-count"></b>
+                        <strong>Students needing support</strong>
+                        <small id="support-meta"></small>
+                    </a>
+                </section>
+
+                <section class="grid cols-2">
+                    <section class="card panel">
+                        <h2>Priority reviews</h2>
+                        <ul class="item-list data-list" id="priority-reviews-list">
+                            <li>
+                                <a class="item" href="reviews.html">
+                                    <span class="tile"><img class="icon" src="../../assets/list.svg" alt=""></span>
+                                    <span class="text">
+                                        <strong data-field="title"></strong>
+                                        <small data-field="meta"></small>
+                                    </span>
+                                    <span class="badge warning" data-field="status"></span>
+                                    <img class="icon chevron" src="../../assets/toRightArrow.svg" alt="">
+                                </a>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="card panel" id="student-support">
+                        <h2>Students needing support</h2>
+                        <ul class="item-list data-list" id="support-list">
+                            <li>
+                                <a class="item" href="students.html">
+                                    <span class="tile"><img class="icon" src="../../assets/people.svg" alt=""></span>
+                                    <span class="text">
+                                        <strong data-field="name"></strong>
+                                        <small data-field="meta"></small>
+                                    </span>
+                                    <span class="badge" data-field="status"></span>
+                                    <img class="icon chevron" src="../../assets/toRightArrow.svg" alt="">
+                                </a>
+                            </li>
+                            <li>
+                                <a class="item" href="report.html">
+                                    <span class="tile"><img class="icon" src="../../assets/flag.svg" alt=""></span>
+                                    <span class="text">
+                                        <strong>Report an issue</strong>
+                                        <small>Alert the instructor to a concern</small>
+                                    </span>
+                                    <img class="icon chevron" src="../../assets/toRightArrow.svg" alt="">
+                                </a>
+                            </li>
+                        </ul>
+                    </section>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <template id="priority-review-template">
+        <li>
+            <a class="item" href="reviews.html">
+                <span class="tile"><img class="icon" src="../../assets/list.svg" alt=""></span>
+                <span class="text">
+                    <strong data-field="title"></strong>
+                    <small data-field="meta"></small>
+                </span>
+                <span class="badge warning" data-field="status"></span>
+                <img class="icon chevron" src="../../assets/toRightArrow.svg" alt="">
+            </a>
+        </li>
+    </template>
+    <template id="support-student-template">
+        <li>
+            <a class="item" href="students.html">
+                <span class="tile"><img class="icon" src="../../assets/people.svg" alt=""></span>
+                <span class="text">
+                    <strong data-field="name"></strong>
+                    <small data-field="meta"></small>
+                </span>
+                <span class="badge" data-field="status"></span>
+                <img class="icon chevron" src="../../assets/toRightArrow.svg" alt="">
+            </a>
+        </li>
+    </template>
+</body>
+</html>
