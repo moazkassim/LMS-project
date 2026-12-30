@@ -1,1 +1,110 @@
 <!-- Owner: 0xM0na | Issue: #20 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson | Bright Campus</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/student.css">
+</head>
+<body class="app">
+    <aside class="sidebar"></aside>
+    <div class="main">
+        <header class="topbar"></header>
+        <main class="content">
+            <a class="link" href="my-courses.html">Back to my courses</a>
+            <section class="page-head">
+                <p class="eyebrow" id="lesson-course-label"></p>
+                <h1 id="lesson-title"></h1>
+                <p id="lesson-meta"></p>
+            </section>
+
+            <div class="alert success" id="lesson-completion-state" hidden>
+                <img class="icon" src="../../assets/done.svg" alt="">
+                <div>
+                    <strong id="completion-title"></strong>
+                    <p id="completion-summary"></p>
+                </div>
+            </div>
+
+            <div class="grid with-aside">
+                <section class="card stack">
+                    <div class="video" id="lesson-video">
+                        <button class="btn" type="button" id="play-lesson">Play video</button>
+                        <span id="lesson-duration"></span>
+                    </div>
+                    <h2>About this lesson</h2>
+                    <p id="lesson-description"></p>
+                    <div class="stack" id="lesson-resources">
+                        <button class="item" type="button" data-resource>
+                            <span class="tile"><img class="icon" src="../../assets/list.svg" alt=""></span>
+                            <span class="text">
+                                <strong data-field="resource-title"></strong>
+                                <small data-field="resource-meta"></small>
+                            </span>
+                        </button>
+                    </div>
+                    <div class="row">
+                        <button class="btn soft" type="button" id="mark-lesson-complete">Mark complete</button>
+                        <a class="btn ghost" href="#question-form">Ask a question</a>
+                    </div>
+                </section>
+
+                <aside class="card stack">
+                    <h2>Course modules</h2>
+                    <div class="stack" id="course-modules">
+                        <section>
+                            <p class="eyebrow" data-field="module-title"></p>
+                            <div class="item">
+                                <span class="tile"><img class="icon" src="../../assets/book.svg" alt=""></span>
+                                <span class="text">
+                                    <strong data-field="lesson-name"></strong>
+                                    <small data-field="lesson-status"></small>
+                                </span>
+                                <span class="badge" data-field="module-status"></span>
+                            </div>
+                        </section>
+                    </div>
+                </aside>
+            </div>
+
+            <section class="card stack" id="question-form">
+                <h2>Ask a question</h2>
+                <p>Your instructor and teaching assistant can reply here.</p>
+                <label class="field">
+                    Your question
+                    <textarea id="lesson-question" name="question" placeholder="What would you like to clarify?"></textarea>
+                </label>
+                <button class="btn" type="button" id="post-question">Post question</button>
+            </section>
+        </main>
+    </div>
+
+    <template id="lesson-resource-template">
+        <button class="item" type="button" data-resource>
+            <span class="tile"><img class="icon" src="../../assets/list.svg" alt=""></span>
+            <span class="text">
+                <strong data-field="resource-title"></strong>
+                <small data-field="resource-meta"></small>
+            </span>
+        </button>
+    </template>
+    <template id="course-module-template">
+        <section>
+            <p class="eyebrow" data-field="module-title"></p>
+            <div class="item">
+                <span class="tile"><img class="icon" src="../../assets/book.svg" alt=""></span>
+                <span class="text">
+                    <strong data-field="lesson-name"></strong>
+                    <small data-field="lesson-status"></small>
+                </span>
+                <span class="badge" data-field="module-status"></span>
+            </div>
+        </section>
+    </template>
+</body>
+</html>
