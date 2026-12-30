@@ -32,21 +32,46 @@
                 <div class="toolbar">
 
                     <div class="field">
-                        <label for="courseSearch">Search</label>
-                        <input type="search" id="courseSearch" placeholder="⌕  Search records...">
-                    </div>
+                    <label for="userSearch">Search</label>
+                    <input
+                        type="search"
+                        id="userSearch"
+                        placeholder="Search by name or email..."
+                    >
+                </div>
 
-                   <div class="row">
+                  <div class="row">
 
-                <button class="btn ghost">
-                    <img src="../../assets/filter.png" alt="filter"> Filter
-                </button>
+    <div>
+        <button class="btn ghost" id="filterBtn" type="button">
+            <img src="../../assets/filter.png" alt="filter"> Filter
+        </button>
 
-                <button class="btn ghost">
-                    <img src="../../assets/down.png" alt="down"> Sort
-                </button>
-
+         <div class="field">
+            <select id="roleFilter" hidden>
+                <option value="all">All Roles</option>
+                <option value="Student">Student</option>
+                <option value="Instructor">Instructor</option>
+                <option value="Teaching Assistant">Teaching Assistant</option>
+                <option value="Admin">Admin</option>
+            </select>
+        </div>
     </div>
+
+    <div>
+        <button class="btn ghost" id="sortBtn" type="button">
+            <img src="../../assets/down.png" alt="sort"> Sort
+        </button>
+
+         <div class="field">
+            <select id="sortSelect" hidden>
+                <option value="asc">Name (A-Z)</option>
+                <option value="desc">Name (Z-A)</option>
+            </select>
+        </div>
+    </div>
+
+</div>
                 </div>
 
                 <table>
@@ -60,43 +85,18 @@
                     </thead>
 
                     <tbody id="usersTable">
-                        <tr>
-                    <td>Maya Chen</td>
-                    <td>Student</td>
-                    <td>maya.chen@brightcampus.edu</td>
-                    <td>Active</td>
-                </tr>
-
-                <tr>
-                    <td>Leah Brooks</td>
-                    <td>Instructor</td>
-                    <td>leah.brooks@brightcampus.edu</td>
-                    <td>Active</td>
-                </tr>
-
-                <tr>
-                    <td>Noah Petal</td>
-                    <td>Teaching assistant</td>
-                    <td>noah.patel@brightcampus.edu</td>
-                    <td>Active</td>
-                </tr>
-
-                <tr>
-                    <td>Jordan Reed</td>
-                    <td>Student</td>
-                    <td>jordan.reed@brightcampus.edu</td>
-                    <td>inactive</td>
-                </tr>
-                    </tbody>
+                </tbody>
                 </table>
 
                 <div class="table-foot">
-                    <span> Showing 1-4 of 4</span>
-                    <button class="btn soft">Page 1 of 1</button>
-                </div>
+                <span id="usersCount">Showing 0 users</span>
+                <button class="btn soft" type="button" disabled>
+                    Page 1
+                </button>
+            </div>
              </section>
         </main>
     </div>
-    
+    <script defer src="../../js/pages/admin-users.js"></script>
 </body>
 </html>
