@@ -15,7 +15,7 @@
 .progress-menu > summary::-webkit-details-marker {
     display: none;
 }
-.menu-panel {
+.progress-menu-panel {
     position: absolute;
     top: calc(100% + 8px);
     right: 0;
@@ -28,11 +28,11 @@
     border-radius: var(--radius);
     background: var(--surface);
 }
-.empty-state {
+.progress-table .progress-empty-state {
     padding: 32px 12px;
     color: var(--muted);
     text-align: center;
 }
-.questions-link {
+.progress-questions-link {
     margin-top: 16px;
 }
