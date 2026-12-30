@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Annoucement</title>
+
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/admin.css"> 
+</head>
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+
+        
+<main class="content">
+
+    <div class="stack">
+
+        <a href="announcements.html" class="link" style="margin-bottom: 18px;">
+            ← Back
+        </a>
+
+        <div class="page-head">
+            <div class="eyebrow">CAMPUS COMMUNICATIONS</div>
+            <h1>Edit Annoucement</h1>
+            <p>Create a campus-wide update.</p>
+        </div>
+
+    </div>
+
+    <form class="stack">
+
+        <section class="card stack">
+
+            <h3>Announcement content</h3>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label for="title">Title</label>
+                    <input
+                        type="text"
+                        id="title"
+                        name="title"
+                        placeholder="Enter announcement title..."
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="audience">Audience</label>
+                    <select id="audience" name="audience" required>
+                        <option value="everyone">Everyone</option>
+                        <option value="students">Students</option>
+                        <option value="teachers">Teachers</option>
+                    </select>
+                </div>
+
+                <div class="field wide">
+                    <label for="message">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="Write announcement message..."
+                        required
+                    ></textarea>
+                </div>
+
+            </div>
+
+        </section>
+
+        <div class="row">
+
+            <button
+                type="submit"
+                class="btn"
+                name="action"
+                value="draft"
+            >
+                <img src="../../assets/true.png" alt="check">
+                Save draft
+            </button>
+
+            <a href="announcements.html" class="btn ghost">
+                Cancel
+            </a>
+
+        </div>
+
+        <div class="row">
+
+            <button
+                type="submit"
+                class="btn"
+                name="action"
+                value="publish"
+            >
+                <img src="../../assets/true.png" alt="check">
+                Publish
+            </button>
+            <button type="button" class="btn danger" name="delete">Delete</button>
+
+        </div>
+
+    </form>
+
+</main>
+
+    </div>
+</body>
+</html>
