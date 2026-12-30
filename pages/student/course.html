@@ -1,1 +1,125 @@
 <!-- Owner: 0xM0na | Issue: #19 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student dashboard | Bright Campus</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/student.css">
+    <link rel="stylesheet" href="../../css/student-course.css">
+</head>
+<body class="app">
+    <aside class="sidebar"></aside>
+    <div class="main">
+        <header class="topbar"></header>
+        <main class="content">
+            <section class="hero">
+                <div>
+                    <p class="eyebrow">Winter term / Student space</p>
+                    <h1>Good morning, <span id="student-name"></span></h1>
+                    <p>A little progress every day adds up.</p>
+                    <a class="btn" href="#continue-learning">Continue learning</a>
+                </div>
+                <img src="../../assets/learner.png" alt="Student studying">
+            </section>
+
+            <div class="grid with-aside">
+                <div class="stack">
+                    <section id="continue-learning">
+                        <div class="row between">
+                            <h2>Continue learning</h2>
+                            <a class="link" href="my-courses.html">My courses</a>
+                        </div>
+                        <article class="card">
+                            <div class="row between">
+                                <div class="row">
+                                    <span class="tile"><img class="icon" src="../../assets/book.svg" alt=""></span>
+                                    <div>
+                                        <strong id="active-course-name"></strong>
+                                        <small id="active-course-lesson"></small>
+                                    </div>
+                                </div>
+                                <span class="ring course-ring" id="active-course-progress"></span>
+                            </div>
+                            <div class="progress" id="active-course-bar"></div>
+                            <div class="row between">
+                                <small id="active-course-summary"></small>
+                                <a class="btn" href="lesson.html">Resume lesson</a>
+                            </div>
+                        </article>
+                    </section>
+
+                    <section>
+                        <div class="row between">
+                            <h2>Your course shelf</h2>
+                            <a class="link" href="catalog.html">Browse catalog</a>
+                        </div>
+                        <div class="grid cols-2">
+                            <article class="card course">
+                                <img class="art" src="../../assets/course-development.png" alt="">
+                                <p class="eyebrow" id="course-one-category"></p>
+                                <h3 id="course-one-name"></h3>
+                                <small id="course-one-summary"></small>
+                                <div class="progress" id="course-one-progress"></div>
+                                <small id="course-one-completion"></small>
+                                <a class="btn soft" href="course.html">Open course</a>
+                            </article>
+                            <article class="card course">
+                                <img class="art" src="../../assets/course-analytics.png" alt="">
+                                <p class="eyebrow" id="course-two-category"></p>
+                                <h3 id="course-two-name"></h3>
+                                <small id="course-two-summary"></small>
+                                <div class="progress" id="course-two-progress"></div>
+                                <small id="course-two-completion"></small>
+                                <a class="btn soft" href="course.html">Open course</a>
+                            </article>
+                        </div>
+                    </section>
+                </div>
+
+                <aside class="stack">
+                    <section class="card">
+                        <h2>Upcoming deadlines</h2>
+                        <ul class="deadline-list" id="deadline-list"></ul>
+                    </section>
+                    <section class="card">
+                        <h2>Announcements</h2>
+                        <ul class="announcement-list" id="announcement-list"></ul>
+                        <a class="link" href="#announcement-list">View notifications</a>
+                    </section>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <template id="deadline-template">
+        <li>
+            <a class="item" href="#">
+                <span class="tile"><img class="icon" src="../../assets/list.svg" alt=""></span>
+                <span class="text">
+                    <strong data-field="title"></strong>
+                    <small data-field="meta"></small>
+                </span>
+                <span class="badge warning" data-field="status"></span>
+                <img class="icon chevron" src="../../assets/toRightArrow.svg" alt="">
+            </a>
+        </li>
+    </template>
+    <template id="announcement-template">
+        <li>
+            <a class="item" href="#">
+                <span class="tile"><img class="icon" src="../../assets/Bell.png" alt=""></span>
+                <span class="text">
+                    <strong data-field="title"></strong>
+                    <small data-field="meta"></small>
+                </span>
+                <img class="icon chevron" src="../../assets/toRightArrow.svg" alt="">
+            </a>
+        </li>
+    </template>
+</body>
+</html>
