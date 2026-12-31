@@ -1,1 +1,89 @@
 <!-- Owner: Menna123mmm | Issue: #25 -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Page name | Bright Campus</title>
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/layout.css" />
+    <link rel="stylesheet" href="../../css/components.css" />
+</head>
+
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+        <main class="content">
+            <div class="page-head">
+                <div class="eyebrow">Workspace</div>
+                <h1>Exams</h1>
+                <p>Create exams, review dates and manage question banks.</p>
+                <a class="btn" href="../instructor/new_exam/create_exam.html"><img src="../../assets/plus.svg"> New
+                    exam</a>
+            </div>
+
+            <div class="stack">
+                <div class="alert success" id="exam-saved-alert" hidden>
+
+                    <div>
+                        <strong>Exam saved</strong>
+                        <span>The exam and questions are ready for review.</span>
+                    </div>
+                </div>
+
+                <section class="card">
+                    <div class="toolbar">
+                        <div class="field">
+                            <label for="search-exams">Search</label>
+                            <input id="search-exams" type="search" placeholder="Search records..." />
+                        </div>
+                        <div class="row">
+                            <button class="btn ghost" type="button" id="filter-exams">
+                                <img src="../../assets/gear icon.svg">
+                                Filter
+                            </button>
+                            <button class="btn ghost" type="button" id="sort-exams">
+                                <img src="../../assets/down icon.svg">
+                                Sort
+                            </button>
+                        </div>
+                    </div>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Exam</th>
+                                <th scope="col">Course</th>
+                                <th scope="col">Duration</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="exams-tbody">
+                            <tr data-href="./exam-editor.html">
+                                <td><a href="./exam-editor.html">Module 3 checkpoint</a></td>
+                                <td>Design Foundations</td>
+                                <td>20 min</td>
+                                <td>Open</td>
+                            </tr>
+                            <tr data-href="./exam-editor.html">
+                                <td><a href="./exam-editor.html">Layout principles midterm</a></td>
+                                <td>Design Foundations</td>
+                                <td>35 min</td>
+                                <td>Closed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="table-foot">
+                        <span id="exams-summary">Showing 1–2 of 2</span>
+                        <span class="badge">Page 1 of 1</span>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="../../js/pages/role-name.js"></script>
+</body>
+
+</html>
