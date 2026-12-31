@@ -1,0 +1,15 @@
+.deadline-list,.announcement-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    list-style: none;
+}
+.deadline-list {
+    min-height: 132px;
+}
+.announcement-list {
+    min-height: 88px;
+}
+.course-ring {
+    border: 4px solid var(--primary-soft);
+}

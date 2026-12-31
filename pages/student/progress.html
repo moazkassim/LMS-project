@@ -1,1 +1,57 @@
 <!-- Owner: 0xM0na | Issue: #21 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning progress | Bright Campus</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/student.css">
+</head>
+<body class="app">
+    <aside class="sidebar"></aside>
+    <div class="main">
+        <header class="topbar"></header>
+        <main class="content">
+            <section class="page-head">
+                <p class="eyebrow">Your milestones</p>
+                <h1>Learning progress</h1>
+                <p>Track lesson completion and required assessments.</p>
+            </section>
+
+            <section class="grid cols-2" id="course-progress-list">
+                <article class="card" data-course-progress>
+                    <span class="ring" data-field="percentage"></span>
+                    <h2 data-field="course-title"></h2>
+                    <div class="progress" data-field="lesson-progress"></div>
+                    <p data-field="lesson-summary"></p>
+                    <p data-field="assessment-summary"></p>
+                    <a class="btn soft" href="lesson.html">Continue course</a>
+                </article>
+                <article class="card" data-course-progress>
+                    <span class="ring" data-field="percentage"></span>
+                    <h2 data-field="course-title"></h2>
+                    <div class="progress" data-field="lesson-progress"></div>
+                    <p data-field="lesson-summary"></p>
+                    <p data-field="assessment-summary"></p>
+                    <a class="btn soft" href="lesson.html">Continue course</a>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <template id="course-progress-template">
+        <article class="card" data-course-progress>
+            <span class="ring" data-field="percentage"></span>
+            <h2 data-field="course-title"></h2>
+            <div class="progress" data-field="lesson-progress"></div>
+            <p data-field="lesson-summary"></p>
+            <p data-field="assessment-summary"></p>
+            <a class="btn soft" href="lesson.html">Continue course</a>
+        </article>
+    </template>
+</body>
+</html>

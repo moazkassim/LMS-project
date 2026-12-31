@@ -1,1 +1,163 @@
 <!-- Owner: Amiirahesham | Issue: #32 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/ta.css">
+</head>
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+
+        <main class="content">
+            <section class="page-head">
+                <p class="eyebrow">WINTER TERM / TEACHING ASSISTANT SPACE</p>
+                <h1>Support workspace</h1>
+                <p id="greeting">Hi Noah. Here's where students in your assigned courses need help today.</p>
+            </section>
+
+            <div class="stack">
+                <section class="grid cols-3">
+                    <a class="card stat" href="#">
+                        <div class="row between">
+                            <span class="tile">
+                                <img class="icon" src="../../assets/list.svg"alt="file icon">
+                                    
+                            </span>
+                            <svg class="icon chevron" viewBox="0 0 24 24">
+                                <path d="m9 18 6-6-6-6"></path>
+                            </svg>
+                        </div>
+                        <b id="pending-reviews-count">8</b>
+                        <strong>Pending reviews</strong>
+                        <small id="pending-reviews-meta">3 in Design Foundations</small>
+                    </a>
+
+                    <a class="card stat" href="#">
+                        <div class="row between">
+                            <span class="tile coral">
+                                <img class="icon" src="../../assets/comment.svg" alt="comment icon">
+                            </span>
+                            <svg class="icon chevron" viewBox="0 0 24 24">
+                                <path d="m9 18 6-6-6-6"></path>
+                            </svg>
+                        </div>
+                        <b id="unanswered-count">4</b>
+                        <strong>Unanswered questions</strong>
+                        <small id="unanswered-meta">2 arrived today</small>
+                    </a>
+
+                    <a class="card stat" href="#">
+                        <div class="row between">
+                            <span class="tile amber">
+                                <img class="icon"src="../../assets/flag.svg" alt="">
+                            </span>
+                            <svg class="icon chevron" viewBox="0 0 24 24">
+                                <path d="m9 18 6-6-6-6"></path>
+                            </svg>
+                        </div>
+                        <b id="support-count">3</b>
+                        <strong>Students needing support</strong>
+                        <small id="support-meta">1 new inactivity flag</small>
+                    </a>
+                </section>
+
+                <section class="grid cols-2">
+                    <section class="card">
+                        <h2>Priority reviews</h2>
+
+                        <ul class="item-list" id="priority-reviews-list">
+                            <li>
+                                <a class="item" href="#" data-id="1">
+                                    <span class="tile">
+                                        <img class="icon" src="../../assets/list.svg"alt="file icon">
+
+                                    </span>
+                                    <span class="text">
+                                        <strong>Hierarchy critique</strong>
+                                        <small>Maya Chen · Submitted Dec 23</small>
+                                    </span>
+                                    <span class="badge warning">Pending</span>
+                                    <svg class="icon chevron" viewBox="0 0 24 24">
+                                        <path d="m9 18 6-6-6-6"></path>
+                                    </svg>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="item" href="#" data-id="2">
+                                    <span class="tile">
+                                        <img class="icon" src="../../assets/list.svg"alt="file icon">
+
+                                    </span>
+                                    <span class="text">
+                                        <strong>Interview plan</strong>
+                                        <small>Elena Diaz · Submitted Dec 22</small>
+                                    </span>
+                                    <span class="badge warning">Pending</span>
+                                    <svg class="icon chevron" viewBox="0 0 24 24">
+                                        <path d="m9 18 6-6-6-6"></path>
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+
+                        <p id="reviews-empty" hidden>No pending reviews.</p>
+                    </section>
+
+                    <section class="card">
+                        <h2>Students needing support</h2>
+
+                        <ul class="item-list" id="support-list">
+                            <li>
+                                <a class="item" href="#" data-id="1">
+                                    <span class="tile">
+                                        <img class="icon" src="../../assets/people.svg"alt=" icon">
+                                    </span>
+                                    <span class="text">
+                                        <strong>Avery Morgan</strong>
+                                        <small>3 of 12 lessons · Inactive for 9 days</small>
+                                    </span>
+                                    <span class="badge">Needs support</span>
+                                    <svg class="icon chevron" viewBox="0 0 24 24">
+                                        <path d="m9 18 6-6-6-6"></path>
+                                    </svg>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="item" href="#">
+                                    <span class="tile">
+                                        <img class="icon" src="../../assets/flag.svg"alt="file icon">
+                                    </span>
+                                    <span class="text">
+                                        <strong>Report an issue</strong>
+                                        <small>Alert the instructor to a concern</small>
+                                    </span>
+                                    <svg class="icon chevron" viewBox="0 0 24 24">
+                                        <path d="m9 18 6-6-6-6"></path>
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+
+                        <p id="support-empty" hidden>No students currently flagged.</p>
+                    </section>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="../../js/pages/ta-dashboard.js"></script>
+</body>
+</html>

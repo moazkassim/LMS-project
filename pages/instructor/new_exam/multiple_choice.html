@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Page name | Bright Campus</title>
+    <link rel="stylesheet" href="../../../css/base.css" />
+    <link rel="stylesheet" href="../../../css/layout.css" />
+    <link rel="stylesheet" href="../../../css/components.css" />
+</head>
+
+<body class="app">
+    <div class="sidebar" id="sidebar"></div>
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+        <main class="content">
+            <div class="page-head">
+                <div class="eyebrow">Question editor</div>
+                <h1>Module 3 checkpoint</h1>
+                <p>3 questions · 20 total marks</p>
+            </div>
+
+            <div class="stack">
+                <div class="row">
+                    <a href="./multiple_choice.html">
+                        <button class="btn soft" type="button" role="tab" aria-selected="true" data-question-type="mcq">
+                            Multiple choice
+                        </button>
+                    </a>
+                    <a href="./true-false.html">
+                        <button class="btn ghost" type="button" role="tab" aria-selected="false"
+                            data-question-type="tf">
+                            True / false
+                        </button>
+                    </a>
+                    <a href="./short_answer.html">
+                        <button class="btn ghost" type="button" role="tab" aria-selected="false"
+                            data-question-type="short">
+                            Short answer
+                        </button>
+                    </a>
+                </div>
+
+                <div class="alert error" role="alert" hidden></div>
+
+                <form class="card stack">
+
+                    <div class="stack" data-panel="mcq">
+                        <h2>Multiple choice</h2>
+                        <div class="form-grid">
+                            <label class="field wide">
+                                Question prompt
+                                <input type="text" name="mcqPrompt"
+                                    value="Which choice most clearly creates visual emphasis?" />
+                            </label>
+                            <label class="field wide">
+                                Option A
+                                <input type="text" name="optionA" value="Increase contrast around the primary action" />
+                            </label>
+                            <label class="field wide">
+                                Option B
+                                <input type="text" name="optionB"
+                                    value="Use the same color and size for every element" />
+                            </label>
+                            <label class="field wide">
+                                Option C
+                                <input type="text" name="optionC" value="Remove all headings to simplify the page" />
+                            </label>
+                            <label class="field wide">
+                                Correct answer
+                                <input type="text" name="mcqAnswer"
+                                    value="Increase contrast around the primary action" />
+                            </label>
+                            <label class="field wide">
+                                Marks
+                                <input type="number" name="mcqMarks" value="6" min="1" />
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="row ">
+                        <button class="btn" type="submit">Save exam</button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="../../js/pages/role-name.js"></script>
+</body>
+
+</html>

@@ -1,1 +1,60 @@
 <!-- Owner: 0xM0na | Issue: #20 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My courses | Bright Campus</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/student.css">
+</head>
+<body class="app">
+    <aside class="sidebar"></aside>
+    <div class="main">
+        <header class="topbar"></header>
+        <main class="content">
+            <section class="page-head">
+                <p class="eyebrow">Your workspace</p>
+                <h1>My courses</h1>
+                <p>Pick up where you left off and keep track of what’s next.</p>
+            </section>
+
+            <section class="grid cols-2" id="enrolled-courses">
+                <article class="card course" data-course-card>
+                    <img class="art" src="../../assets/course-design.png" alt="">
+                    <p class="eyebrow" data-field="category"></p>
+                    <h3 data-field="title"></h3>
+                    <small data-field="summary"></small>
+                    <div class="progress" data-field="progress"></div>
+                    <small data-field="completion"></small>
+                    <a class="btn soft" href="lesson.html">Continue course</a>
+                </article>
+                <article class="card course" data-course-card>
+                    <img class="art" src="../../assets/course-development.png" alt="">
+                    <p class="eyebrow" data-field="category"></p>
+                    <h3 data-field="title"></h3>
+                    <small data-field="summary"></small>
+                    <div class="progress" data-field="progress"></div>
+                    <small data-field="completion"></small>
+                    <a class="btn soft" href="lesson.html">Continue course</a>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <template id="enrolled-course-template">
+        <article class="card course" data-course-card>
+            <img class="art" data-field="image" alt="">
+            <p class="eyebrow" data-field="category"></p>
+            <h3 data-field="title"></h3>
+            <small data-field="summary"></small>
+            <div class="progress" data-field="progress"></div>
+            <small data-field="completion"></small>
+            <a class="btn soft" href="lesson.html">Continue course</a>
+        </article>
+    </template>
+</body>
+</html>
