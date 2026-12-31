@@ -31,55 +31,73 @@
         </div>
     </div>
 
-            <form class="stack">
-                <section class="card stack">
-                    <h3>Account details</h3>
-                    <div class="form-grid">
+            
+<form class="stack" id="createUserForm">
+    <section class="card stack">
+        <h3>Account details</h3>
 
-                        <div class="field">
-                            <label for="user_name">Name</label>
-                            <input type="text" id="user_name" name="user_name" placeholder="Enter your name..." required>
-                        </div>
+        <div class="form-grid">
+            <div class="field">
+                <label for="user_name">Name</label>
+                <input
+                    type="text"
+                    id="user_name"
+                    name="fullName"
+                    placeholder="Enter full name..."
+                    required
+                >
+            </div>
 
-                        <div class="field">
-                            <label for="user_email">Email</label>
-                            <input type="email" id="user_email" name="user_email" placeholder="Enter your mail..." required>          
-                        </div>   
-                    </div>
+            <div class="field">
+                <label for="user_email">Email</label>
+                <input
+                    type="email"
+                    id="user_email"
+                    name="email"
+                    placeholder="Enter email..."
+                    required
+                >
+            </div>
+        </div>
 
-                          <div class="form-grid">
-                        <div class="field">
-                            <label for="user_role">Role</label>
-                            <select id="user_role" name="user_role"  required>
-                                <option value=""  disabled>Select role</option>
-                                <option value="student">Student</option>
-                                <option value="instructor">Instructor</option>
-                                <option value="teaching_assistant">Teaching assistant</option>
-                            </select>
-                        </div>
-                        <div class="field">
-                            <label for="user_status">Account Access</label>
-                            <select id="user_status" name="user_status" required>
-                                <option value="" disabled>Select Access</option>
-                                <option value="active">Active</option>
-                                <option value="inactive">Inactive</option>
-                            </select>
-                        </div>
+        <div class="form-grid">
+            <div class="field">
+                <label for="user_role">Role</label>
+                <select id="user_role" name="role" required>
+                    <option value="" selected disabled>Select role</option>
+                    <option value="student">Student</option>
+                    <option value="instructor">Instructor</option>
+                    <option value="ta">Teaching Assistant</option>
+                    <option value="admin">Admin</option>
+                </select>
+            </div>
 
-                    </div>
-                </section>
+            <div class="field">
+                <label for="user_status">Account access</label>
+                <select id="user_status" name="isActive" required>
+                    <option value="" selected disabled>Select access</option>
+                    <option value="true">Active</option>
+                    <option value="false">Inactive</option>
+                </select>
+            </div>
+        </div>
 
-                <div class="row">
-                    <button type="submit" class="btn">
-                        <img  src="../../assets/true.png" alt="check">
-                        Save User
-                    </button>
+        <p id="formMessage" class="alert" hidden></p>
+    </section>
 
-                    <a href="users.html" class="btn ghost">Cancel</a>
-                </div>
-            </form>
+    <div class="row">
+        <button type="submit" class="btn">
+            <img src="../../assets/true.png" alt="">
+            Save User
+        </button>
+
+        <a href="users.html" class="btn ghost">Cancel</a>
+    </div>
+</form>
+
 
         </main>
     </div>
+    <script type="module" src="../../js/pages/admin-create-user.js"></script>
 </body>
 </html>
