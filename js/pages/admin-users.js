@@ -93,6 +93,7 @@ function applyFilters(){
         return b.fullName.localeCompare(a.fullName);
     })
     currentPageNumber=1;
+    filteredUsers = result;
     displayAllUsers(result);
 }
 
