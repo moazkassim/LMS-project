@@ -10,6 +10,7 @@ class AdminService {
 
     // Get user by ID
     getUserById(userId) {
+        return StorageManager.getById(STORAGE_KEYS.USERS,userId);
 
     }
 
@@ -54,7 +55,34 @@ class AdminService {
 
     // Update existing user
     updateUser(userId, updatedData) {
+        const users=this.getAllUsers();
 
+        const user=users.find(user=>user.id===userId);
+
+        if(!user){
+            throw new Error("User not found");
+        }
+        if(!updatedData.fullName || !updatedData.fullName.trim()){
+            throw new Error("Full name is required");
+        }
+        if(!isValidEmail(updatedData.email)){
+            throw new Error("Please enter a valid email");
+        }
+        if(!VALID_ROLES.includes(updatedData.role)){
+            throw new Error("Invlaid user role");
+        }
+
+        const emailExists=users.some(user=>user.id!==userId && user.email.toLowerCase()===updatedData.email.trim().toLowerCase());
+        if(emailExists){
+            throw new Error("This email is already registered");
+        }
+
+        return StorageManager.updateById(STORAGE_KEYS.USERS,userId,{
+            fullName:updatedData.fullName.trim(),
+            email:updatedData.email.trim().toLowerCase(),
+            role:updatedData.role,
+            isActive:updatedData.isActive
+        })
     }
 
     // Delete or deactivate user

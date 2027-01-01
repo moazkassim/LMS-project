@@ -15,6 +15,17 @@ const prevBtn=document.querySelector("#prevBtn");
 const nextBtn=document.querySelector("#nextBtn");
 const currentPage=document.querySelector("#currentPage");
 
+const successMessage=document.querySelector("#successMessage");
+const params=new URLSearchParams(location.search);
+if(params.get("success")==="updated"){
+    successMessage.hidden=false;
+    successMessage.style.marginBottom="20px";
+     setTimeout(() => {
+        successMessage.hidden = true;
+        window.history.replaceState({}, "", location.pathname);
+    }, 2000);
+}
+
 
 let users=adminService.getAllUsers() || [];
 const USERS_PER_PAGE=5;
@@ -60,7 +71,17 @@ function displayAllUsers(usersRender){
         const statusCell=document.createElement("td");
         statusCell.textContent=user.isActive?"Active":"Inactive";
 
-        row.append(nameCell,roleCell,emailCell,statusCell);
+        const actionsCell = document.createElement("td");
+
+        const editLink = document.createElement("a");
+
+        editLink.href = `./edit-user.html?id=${user.id}`;
+        editLink.textContent = "Edit";
+        editLink.className = "btn ghost";
+
+        actionsCell.appendChild(editLink);
+
+        row.append(nameCell,roleCell,emailCell,statusCell,actionsCell);
 
         usersTable.appendChild(row);
     });
