@@ -4,7 +4,13 @@
 
 <head>
     <meta charset="UTF-8" />
-    <title>Page name | Bright Campus</title>
+    <title>Grades | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="../../css/base.css" />
     <link rel="stylesheet" href="../../css/layout.css" />
     <link rel="stylesheet" href="../../css/components.css" />
@@ -15,14 +21,13 @@
     <div class="main">
         <header class="topbar" id="topbar"></header>
         <main class="content">
-
             <section class="stack">
                 <div class="page-head">
                     <div class="eyebrow">WORKSPACE</div>
                     <h1>Gradebook</h1>
                     <p>Review scores before making them visible to students.</p>
-                    <a class="btn" href="./puplish_grades.html">
-                        <img src="../../assets/plus.svg">
+                    <a class="btn" href="./publish_grades.html">
+                        <img src="../../assets/plus.svg" alt="" />
                         <span>Publish grades</span>
                     </a>
                 </div>
@@ -35,11 +40,11 @@
                         </div>
                         <div class="row">
                             <button class="btn ghost" type="button">
-                                <img src="../../assets/filter.svg">
+                                <img src="../../assets/filter.svg" alt="" />
                                 <div>Filter</div>
                             </button>
                             <button class="btn ghost" type="button">
-                                <img src="../../assets/down icon.svg">
+                                <img src="../../assets/down.png" alt="" />
                                 <div>Sort</div>
                             </button>
                         </div>
@@ -76,12 +81,10 @@
                     </div>
                 </div>
             </section>
-
-
-
         </main>
     </div>
-    <script type="module" src="../../js/pages/role-name.js"></script>
+    <script type="module" src="../../js/core/layout.js"></script>
+    <script type="module" src="../../js/pages/instructor-grades.js"></script>
 </body>
 
 </html>

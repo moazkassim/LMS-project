@@ -1,1 +1,92 @@
 <!-- Owner: moazkassim | Issue: Backup and Restore -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Backup &amp; restore | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/layout.css" />
+    <link rel="stylesheet" href="../../css/components.css" />
+  </head>
+  <body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+
+      <main class="content stack">
+        <section id="backup-main-view" class="stack">
+          <header class="page-head">
+            <p class="eyebrow">LOCAL DATA</p>
+            <h1>Backup &amp; restore</h1>
+            <p>Export or restore a small JSON backup of this device’s campus data.</p>
+          </header>
+
+          <div class="alert" id="backup-alert" role="status" hidden></div>
+
+          <div class="grid cols-2">
+            <article class="card card-padded stack">
+              <h2>Export backup</h2>
+              <button class="item" id="export-backup-btn" type="button">
+                <span class="tile" data-icon="file"></span>
+                <span class="text">
+                  <strong>Download local backup</strong>
+                  <small>Users, courses, enrollments and activity · JSON</small>
+                </span>
+                <span data-icon="chev" data-icon-class="icon chevron"></span>
+              </button>
+            </article>
+
+            <article class="card card-padded stack">
+              <h2>Restore backup</h2>
+              <label class="sr-only" for="backup-file-input">Choose a JSON backup file</label>
+              <input id="backup-file-input" type="file" accept="application/json,.json" hidden />
+              <button class="item" id="choose-backup-btn" type="button">
+                <span class="tile" data-icon="flag"></span>
+                <span class="text">
+                  <strong>Choose a JSON backup</strong>
+                  <small>Restore replaces current data on this device.</small>
+                </span>
+                <span data-icon="chev" data-icon-class="icon chevron"></span>
+              </button>
+            </article>
+          </div>
+        </section>
+
+        <section id="backup-confirm-view" class="stack" hidden>
+          <header class="page-head">
+            <p class="eyebrow">REVIEW ACTION</p>
+            <h1>Restore local backup?</h1>
+            <p>Confirm this action before continuing.</p>
+          </header>
+
+          <article class="card card-padded confirm-box stack">
+            <div class="alert error" role="alert">
+              <span data-icon="flag"></span>
+              <div>
+                <strong id="selected-backup-name">Selected: bright-campus-backup.json</strong>
+                <p>Restoring this JSON backup overwrites current data on this device. Export a backup first.</p>
+              </div>
+            </div>
+
+            <div class="row">
+              <button class="btn ghost" id="cancel-restore-btn" type="button">Cancel</button>
+              <button class="btn danger" id="confirm-restore-btn" type="button">
+                <span data-icon="check"></span>
+                <span>Restore local backup</span>
+              </button>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="../../js/pages/admin-backup.js"></script>
+  </body>
+</html>

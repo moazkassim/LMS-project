@@ -50,7 +50,7 @@ const COURSES = [
         id: "2",
         title: "User Research Studio",
         canProposeGrades: false,
-        image: "../../assets/user-research-studio.png",
+        image: "../../assets/course-research.png",
         modules: [
             {
                 id: "1",
@@ -114,12 +114,14 @@ const params = new URLSearchParams(window.location.search);
 const courseId = params.get("id") || "1";
 const currentCourse = COURSES.find((course) => course.id === courseId) || COURSES[0];
 
+// Displays the course overview section and hides the lesson detail section.
 function showCourseView() {
     lessonView.hidden = true;
     courseView.hidden = false;
     document.title = `${currentCourse.title} | Bright Campus`;
 }
 
+// Fills and displays the read-only lesson detail view for the selected module.
 function showLessonView(mod) {
     lessonEyebrow.textContent = `READ-ONLY COURSE / ${currentCourse.title.toUpperCase()}`;
     lessonTitle.textContent = mod.lesson.title;
@@ -135,14 +137,15 @@ function showLessonView(mod) {
     document.title = "Read-only lesson | Bright Campus";
 }
 
+// Renders the selected course's title, TA permissions, links, and module outline.
 function renderCourse() {
     courseTitle.textContent = currentCourse.title;
     permissionText.textContent = currentCourse.canProposeGrades
         ? "Proposed grades are enabled for this course."
         : "Grading permission is disabled for this course.";
 
-    enrolledLink.href = `./enrolled-students.html?courseId=${currentCourse.id}`;
-    reviewsLink.href = `./submission-reviews.html?courseId=${currentCourse.id}`;
+    enrolledLink.href = `./students.html?courseId=${currentCourse.id}`;
+    reviewsLink.href = `./reviews.html?courseId=${currentCourse.id}`;
 
     outlineList.replaceChildren();
     for (const mod of currentCourse.modules) {

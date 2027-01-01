@@ -3,14 +3,20 @@
 
 <head>
     <meta charset="UTF-8" />
-    <title>Page name | Bright Campus</title>
+    <title>Question editor | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="../../../css/base.css" />
     <link rel="stylesheet" href="../../../css/layout.css" />
     <link rel="stylesheet" href="../../../css/components.css" />
 </head>
 
 <body class="app">
-    <div class="sidebar" id="sidebar"></div>
+    <aside class="sidebar" id="sidebar"></aside>
     <div class="main">
         <header class="topbar" id="topbar"></header>
         <main class="content">
@@ -23,7 +29,7 @@
             <div class="stack">
                 <div class="row" role="tablist" aria-label="Question types">
                     <a href="./multiple_choice.html">
-                        <button class="btn ghost" type="button" role="tab" aria-selected="true"
+                        <button class="btn ghost" type="button" role="tab" aria-selected="false"
                             data-question-type="mcq">
                             Multiple choice
                         </button>
@@ -35,7 +41,7 @@
                         </button>
                     </a>
                     <a href="./short_answer.html">
-                        <button class="btn soft" type="button" role="tab" aria-selected="false"
+                        <button class="btn soft" type="button" role="tab" aria-selected="true"
                             data-question-type="short">
                             Short answer
                         </button>
@@ -45,7 +51,6 @@
                 <div class="alert error" id="editor-error" role="alert" hidden></div>
 
                 <form class="card stack" id="question-editor-form" novalidate>
-
                     <div class="stack" data-panel="short">
                         <h2>Short answer</h2>
                         <div class="form-grid">
@@ -66,14 +71,14 @@
                         </div>
                     </div>
 
-                    <div class="row ">
+                    <div class="row">
                         <button class="btn" type="submit">Save exam</button>
                     </div>
                 </form>
             </div>
         </main>
     </div>
-    <script type="module" src="../../js/pages/role-name.js"></script>
+    <script type="module" src="../../../js/core/layout.js"></script>
 </body>
 
 </html>

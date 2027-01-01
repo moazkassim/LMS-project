@@ -1,1 +1,118 @@
 <!-- Owner: Amiirahesham | Issue: #31 -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Assignments | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/layout.css" />
+    <link rel="stylesheet" href="../../css/components.css" />
+    <link rel="stylesheet" href="../../css/stdAs.css" />
+  </head>
+  <body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+
+      <main class="content stack">
+        <header class="page-head">
+          <p class="eyebrow">ASSESSMENTS</p>
+          <h1>Assignments</h1>
+          <p>Review instructions, send your work, and read instructor feedback.</p>
+        </header>
+
+        <section class="card card-padded" aria-label="Assignment queue">
+          <ul class="assignment-list" id="assignments-list">
+            <li>
+              <a class="item" href="#assignment-details" data-id="asg-1" data-status="not-submitted">
+                <span class="tile" data-icon="file"></span>
+                <span class="text">
+                  <strong>Hierarchy critique</strong>
+                  <small>Design Foundations · Due Dec 28 · 100 marks</small>
+                </span>
+                <span class="badge">Not submitted</span>
+                <span data-icon="chev" data-icon-class="icon chevron"></span>
+              </a>
+            </li>
+
+            <li>
+              <a class="item" href="#assignment-details" data-id="asg-2" data-status="submitted">
+                <span class="tile" data-icon="file"></span>
+                <span class="text">
+                  <strong>CSS layout practice</strong>
+                  <small>Web Development · Due Jan 8 · 50 marks</small>
+                </span>
+                <span class="badge">Submitted</span>
+                <span data-icon="chev" data-icon-class="icon chevron"></span>
+              </a>
+            </li>
+
+            <li>
+              <a class="item" href="#assignment-details" data-id="asg-3" data-status="overdue">
+                <span class="tile" data-icon="file"></span>
+                <span class="text">
+                  <strong>Typography audit</strong>
+                  <small>Design Foundations · Closed Dec 19 · 50 marks</small>
+                </span>
+                <span class="badge error">Overdue</span>
+                <span data-icon="chev" data-icon-class="icon chevron"></span>
+              </a>
+            </li>
+
+            <li>
+              <a class="item" href="#assignment-details" data-id="asg-4" data-status="graded">
+                <span class="tile" data-icon="medal"></span>
+                <span class="text">
+                  <strong>Grid system exercise</strong>
+                  <small>Design Foundations · Evaluated Dec 21 · 46/50</small>
+                </span>
+                <span class="badge success">Graded</span>
+                <span data-icon="chev" data-icon-class="icon chevron"></span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="card card-padded stack" id="assignment-details" hidden>
+          <button class="link back-link" id="back-to-assignments" type="button">Back to assignments</button>
+          <h2 id="detail-title">Hierarchy critique</h2>
+          <p id="detail-meta">Design Foundations · Due Dec 28 · 100 marks</p>
+
+          <div class="row">
+            <button class="btn soft" id="text-btn" type="button">Text response</button>
+            <button class="btn ghost" id="url-btn" type="button">URL link</button>
+          </div>
+
+          <div class="alert" id="form-message" role="status" hidden></div>
+
+          <form class="stack" id="submission-form" novalidate>
+            <div class="field" id="text-field">
+              <label for="response-text">Your response</label>
+              <textarea id="response-text" placeholder="Write your assignment response..."></textarea>
+            </div>
+
+            <div class="field" id="url-field" hidden>
+              <label for="response-url">Submission URL</label>
+              <input id="response-url" type="url" placeholder="https://submissions.example/work" />
+            </div>
+
+            <div class="row">
+              <button class="btn" id="submit-btn" type="submit" disabled>Submit assignment</button>
+              <button class="btn ghost" id="sample-btn" type="button">Insert sample response</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="../../js/core/layout.js"></script>
+    <script type="module" src="../../js/pages/student-assignments.js"></script>
+  </body>
+</html>

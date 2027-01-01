@@ -16,17 +16,20 @@ const messageBox = document.getElementById("form-message");
 
 let mode = "text";
 
+// Shows a feedback alert message (e.g., "success" or "error") on the form.
 function showMessage(text, type) {
     messageBox.className = `alert ${type}`;
     messageBox.textContent = text;
     messageBox.hidden = false;
 }
 
+// Hides and clears the form feedback alert.
 function hideMessage() {
     messageBox.hidden = true;
     messageBox.textContent = "";
 }
 
+// Checks whether a submitted link is a valid http:// or https:// URL.
 function isValidUrl(value) {
     try {
         const parsed = new URL(value);
@@ -36,6 +39,7 @@ function isValidUrl(value) {
     }
 }
 
+// Enables or disables the submit button and toggles the sample-fill button.
 function updateButtons() {
     const value = mode === "text"
         ? responseText.value.trim()
@@ -45,6 +49,7 @@ function updateButtons() {
     sampleBtn.hidden = mode !== "text" || value.length > 0;
 }
 
+// Switches the submission form between "text" response mode and "url" mode.
 function setMode(nextMode) {
     mode = nextMode;
     const isText = mode === "text";

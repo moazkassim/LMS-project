@@ -1,1 +1,54 @@
 <!-- Owner: moazkassim | Issue: Notifications -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Notifications | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+  </head>
+  <body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+
+      <main class="content stack">
+        <header class="page-head">
+          <p class="eyebrow">CAMPUS UPDATES</p>
+          <h1>Notifications</h1>
+          <p>A single place for new activity and reminders.</p>
+        </header>
+
+        <div class="alert success" id="notifications-alert" role="status" hidden></div>
+
+        <section class="card card-padded stack" aria-label="Notification inbox">
+          <div class="row">
+            <button class="btn soft" id="filter-all-btn" type="button">All updates</button>
+            <button class="btn ghost" id="mark-all-read-btn" type="button">
+              <span data-icon="check"></span>
+              <span>Mark all as read</span>
+            </button>
+          </div>
+
+          <ul class="list-plain" id="notifications-list"></ul>
+
+          <div class="stack" id="notifications-empty" hidden>
+            <span class="tile" data-icon="bell"></span>
+            <h3>You’re all caught up</h3>
+            <p>New campus updates and reminders will appear here.</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="../js/pages/notifications.js"></script>
+  </body>
+</html>

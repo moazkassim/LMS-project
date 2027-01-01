@@ -1,1 +1,160 @@
 <!-- Owner: Amiirahesham | Issue: #30 -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Assignments | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/layout.css" />
+    <link rel="stylesheet" href="../../css/components.css" />
+  </head>
+  <body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+
+      <main class="content stack">
+        <section id="assignments-list-view" class="stack">
+          <header class="page-head">
+            <p class="eyebrow">WORKSPACE</p>
+            <h1>Assignments</h1>
+            <p>Manage briefs and review incoming work.</p>
+            <button class="btn" id="new-assignment-btn" type="button">
+              <span data-icon="plus"></span>
+              <span>New assignment</span>
+            </button>
+          </header>
+
+          <section class="card card-padded" aria-label="Assignments table">
+            <div class="toolbar">
+              <div class="field">
+                <label for="assignment-search">Search</label>
+                <div class="input-wrap">
+                  <span data-icon="search"></span>
+                  <input id="assignment-search" type="search" placeholder="Search records…" />
+                </div>
+              </div>
+
+              <div class="row">
+                <button class="btn ghost" id="assignment-filter-btn" type="button">
+                  <span data-icon="gear"></span>
+                  <span>Filter</span>
+                </button>
+                <button class="btn ghost" id="assignment-sort-btn" type="button">
+                  <span data-icon="down"></span>
+                  <span>Sort</span>
+                </button>
+              </div>
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Assignment ↑</th>
+                  <th scope="col">Course</th>
+                  <th scope="col">Deadline</th>
+                  <th scope="col">Submissions</th>
+                </tr>
+              </thead>
+              <tbody id="assignments-table-body">
+                <tr data-id="asg-1">
+                  <td>Hierarchy critique</td>
+                  <td>Design Foundations</td>
+                  <td>Dec 28</td>
+                  <td>18 / 26</td>
+                </tr>
+                <tr data-id="asg-4">
+                  <td>Grid system exercise</td>
+                  <td>Design Foundations</td>
+                  <td>Dec 19</td>
+                  <td>24 / 26</td>
+                </tr>
+                <tr data-id="asg-5">
+                  <td>Interview plan</td>
+                  <td>User Research Studio</td>
+                  <td>Jan 8</td>
+                  <td>9 / 20</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="table-foot">
+              <span id="assignments-count">Showing 1–3 of 3</span>
+              <span class="btn soft">Page 1 of 1</span>
+            </div>
+          </section>
+
+          <a class="link" id="open-submissions-link" href="grades.html">
+            <span data-icon="file"></span>
+            <span>Open submissions</span>
+          </a>
+        </section>
+
+        <section id="create-assignment-view" class="stack" hidden>
+          <button class="link back-link" id="back-to-assignments-btn" type="button">Back</button>
+
+          <header class="page-head">
+            <p class="eyebrow">ASSESSMENT AUTHORING</p>
+            <h1>Create assignment</h1>
+            <p>Add a clear brief, due date and maximum mark.</p>
+          </header>
+
+          <form class="stack" id="assignment-form" novalidate>
+            <section class="card card-padded stack">
+              <h2>Assignment details</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="assignment-title">Title</label>
+                  <input id="assignment-title" name="title" type="text" placeholder="Visual balance study" required />
+                </div>
+                <div class="field">
+                  <label for="assignment-deadline">Deadline</label>
+                  <input id="assignment-deadline" name="deadline" type="datetime-local" required />
+                </div>
+                <div class="field wide">
+                  <label for="assignment-description">Description</label>
+                  <textarea
+                    id="assignment-description"
+                    name="description"
+                    placeholder="Compare two pages and explain how layout affects reading order."
+                  ></textarea>
+                </div>
+                <div class="field">
+                  <label for="assignment-max-grade">Maximum grade</label>
+                  <input id="assignment-max-grade" name="maxGrade" type="number" min="1" value="50" required />
+                </div>
+                <div class="field">
+                  <label for="assignment-links">Reference links</label>
+                  <input
+                    id="assignment-links"
+                    name="links"
+                    type="url"
+                    placeholder="https://resources.example/design-rubric"
+                  />
+                </div>
+              </div>
+            </section>
+
+            <div class="row">
+              <button class="btn" type="submit">
+                <span data-icon="check"></span>
+                <span>Save assignment</span>
+              </button>
+              <button class="btn ghost" id="cancel-assignment-btn" type="button">Cancel</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="../../js/core/layout.js"></script>
+    <script type="module" src="../../js/pages/instructor-assignments.js"></script>
+  </body>
+</html>

@@ -1,1 +1,146 @@
 <!-- Owner: reemmustaffa | Issue: Announcements -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Announcements | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/layout.css" />
+    <link rel="stylesheet" href="../../css/components.css" />
+  </head>
+  <body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+
+      <main class="content stack">
+        <section id="announcements-list-view" class="stack">
+          <header class="page-head">
+            <p class="eyebrow">WORKSPACE</p>
+            <h1>Course announcements</h1>
+            <p>Keep enrolled students informed about course updates.</p>
+            <button class="btn" id="new-announcement-btn" type="button">
+              <span data-icon="plus"></span>
+              <span>New announcement</span>
+            </button>
+          </header>
+
+          <section class="card card-padded" aria-label="Course announcements table">
+            <div class="toolbar">
+              <div class="field">
+                <label for="announcement-search">Search</label>
+                <div class="input-wrap">
+                  <span data-icon="search"></span>
+                  <input id="announcement-search" type="search" placeholder="Search records…" />
+                </div>
+              </div>
+
+              <div class="row">
+                <button class="btn ghost" id="announcement-filter-btn" type="button">
+                  <span data-icon="gear"></span>
+                  <span>Filter</span>
+                </button>
+                <button class="btn ghost" id="announcement-sort-btn" type="button">
+                  <span data-icon="down"></span>
+                  <span>Sort</span>
+                </button>
+              </div>
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Title ↑</th>
+                  <th scope="col">Course</th>
+                  <th scope="col">Posted</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody id="announcements-table-body">
+                <tr data-id="ann-3">
+                  <td>Studio hours this Friday</td>
+                  <td>Design Foundations</td>
+                  <td>Dec 22</td>
+                  <td>Published</td>
+                </tr>
+                <tr data-id="ann-4">
+                  <td>Project critique dates</td>
+                  <td>User Research Studio</td>
+                  <td>Dec 19</td>
+                  <td>Draft</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="table-foot">
+              <span id="announcements-count">Showing 1–2 of 2</span>
+              <span class="btn soft">Page 1 of 1</span>
+            </div>
+          </section>
+        </section>
+
+        <section id="create-announcement-view" class="stack" hidden>
+          <button class="link back-link" id="back-to-announcements-btn" type="button">Back</button>
+
+          <header class="page-head">
+            <p class="eyebrow">COURSE COMMUNICATIONS</p>
+            <h1>Course announcement</h1>
+            <p>Share an update with students in this course.</p>
+          </header>
+
+          <form class="stack" id="course-announcement-form" novalidate>
+            <section class="card card-padded stack">
+              <h2>Announcement</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="announcement-title">Title</label>
+                  <input
+                    id="announcement-title"
+                    name="title"
+                    type="text"
+                    placeholder="Studio hours this Friday"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="announcement-course">Course</label>
+                  <select id="announcement-course" name="courseId" required>
+                    <option value="crs-design-101">Design Foundations</option>
+                    <option value="crs-research-101">User Research Studio</option>
+                  </select>
+                </div>
+                <div class="field wide">
+                  <label for="announcement-message">Message</label>
+                  <textarea
+                    id="announcement-message"
+                    name="message"
+                    placeholder="Join Friday studio hours from 2 to 4 PM to review your hierarchy critique."
+                    required
+                  ></textarea>
+                </div>
+              </div>
+            </section>
+
+            <div class="row">
+              <button class="btn" type="submit">
+                <span data-icon="check"></span>
+                <span>Publish announcement</span>
+              </button>
+              <button class="btn ghost" id="cancel-announcement-btn" type="button">Cancel</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="../../js/core/layout.js"></script>
+    <script type="module" src="../../js/pages/instructor-announcements.js"></script>
+  </body>
+</html>

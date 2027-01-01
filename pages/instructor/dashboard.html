@@ -4,7 +4,13 @@
 
 <head>
     <meta charset="UTF-8" />
-    <title>Page name | Bright Campus</title>
+    <title>Dashboard | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="../../css/base.css" />
     <link rel="stylesheet" href="../../css/layout.css" />
     <link rel="stylesheet" href="../../css/components.css" />
@@ -25,10 +31,10 @@
 
             <div class="stack">
                 <section class="grid cols-4" aria-label="Overview statistics">
-                    <a class="card stat" href="./courses.html">
+                    <a class="card stat" href="./course-builder.html">
                         <div class="row between">
                             <span class="tile">
-                                <img src="../../assets/book.svg">
+                                <img src="../../assets/book.svg" alt="" />
                             </span>
                         </div>
                         <b>3</b>
@@ -39,7 +45,7 @@
                     <a class="card stat" href="./assignments.html">
                         <div class="row between">
                             <span class="tile coral">
-                                <img src="../../assets/file_black_icon.svg">
+                                <img src="../../assets/icons/file icon.svg" alt="" />
                             </span>
                         </div>
                         <b>12</b>
@@ -47,12 +53,11 @@
                         <small>5 due for review this week</small>
                     </a>
 
-                    <a class="card stat" href="./student-progress.html">
+                    <a class="card stat" href="./progress.html">
                         <div class="row between">
                             <span class="tile teal" aria-hidden="true">
-                                <img src="../../assets/chart_black_icon.svg">
+                                <img src="../../assets/icons/chart icon.svg" alt="" />
                             </span>
-
                         </div>
                         <b>68%</b>
                         <strong>Average progress</strong>
@@ -62,7 +67,7 @@
                     <a class="card stat" href="./questions.html">
                         <div class="row between">
                             <div class="tile amber">
-                                <img src="../../assets/chat_black_icon.svg">
+                                <img src="../../assets/comment.svg" alt="" />
                             </div>
                         </div>
                         <b>4</b>
@@ -75,22 +80,20 @@
                     <section class="card">
                         <h2>Assigned courses</h2>
                         <div>
-                            <a class="item" href="./courses.html">
+                            <a class="item" href="./course-builder.html">
                                 <div class="tile">
-                                    <img src="../../assets/file icon.svg">
-
+                                    <img src="../../assets/icons/file icon.svg" alt="" />
                                 </div>
                                 <div class="text">
                                     <strong>Design Foundations</strong>
                                     <small>26 students · 3 modules</small>
                                 </div>
                                 <span class="badge success">Published</span>
-
                             </a>
 
-                            <a class="item" href="./courses.html">
+                            <a class="item" href="./course-builder.html">
                                 <span class="tile" aria-hidden="true">
-                                    <img src="../../assets/icons/file icon.svg">
+                                    <img src="../../assets/icons/file icon.svg" alt="" />
                                 </span>
                                 <div class="text">
                                     <strong>User Research Studio</strong>
@@ -102,30 +105,28 @@
                     </section>
 
                     <section class="card" aria-labelledby="grading-queue-heading">
-                        <h2>Grading queue</h2>
+                        <h2 id="grading-queue-heading">Grading queue</h2>
                         <div>
                             <a class="item" href="./assignments.html">
                                 <span class="tile" aria-hidden="true">
-                                    <img src="../../assets/file icon.svg">
+                                    <img src="../../assets/icons/file icon.svg" alt="" />
                                 </span>
                                 <div class="text">
                                     <strong>Hierarchy critique</strong>
                                     <small>Maya Chen · Dec 23</small>
                                 </div>
                                 <span class="badge warning">Pending</span>
-
                             </a>
 
                             <a class="item" href="./assignments.html">
                                 <span class="tile" aria-hidden="true">
-                                    <img src="../../assets/file icon.svg">
+                                    <img src="../../assets/icons/file icon.svg" alt="" />
                                 </span>
                                 <div class="text">
                                     <strong>Grid system exercise</strong>
                                     <small>Elena Diaz · Dec 20</small>
                                 </div>
-                                <div class="badge warning">Pending</div>
-
+                                <span class="badge warning">Pending</span>
                             </a>
                         </div>
                     </section>
@@ -162,7 +163,8 @@
             </div>
         </main>
     </div>
-    <script type="module" src="../../js/pages/role-name.js"></script>
+    <script type="module" src="../../js/core/layout.js"></script>
+    <script type="module" src="../../js/pages/instructor-dashboard.js"></script>
 </body>
 
 </html>
