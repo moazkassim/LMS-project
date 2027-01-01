@@ -33,7 +33,25 @@
 .field input, .field select, .field textarea { min-height: 44px; padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--radius-sm); font: 400 13px var(--font); color: var(--text); background: var(--surface); }
 .field textarea { min-height: 96px; resize: vertical; }
 .field :is(input, textarea):read-only { background: var(--bg); color: var(--muted); }
-.field input.invalid { border-color: var(--danger); }
+.field :is(input, select, textarea).invalid { border-color: var(--danger); }
+.field-error { color: var(--danger); font-size: 12px; font-weight: 500; }
+.input-wrap { position: relative; display: flex; align-items: center; }
+.input-wrap .icon { position: absolute; left: 12px; width: 16px; height: 16px; color: var(--muted); pointer-events: none; }
+.input-wrap input { width: 100%; padding-left: 36px; }
+.back-link { margin-bottom: 14px; }
+.confirm-box { max-width: 600px; }
+.list-plain { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.chevron { width: 16px; height: 16px; color: var(--muted); flex: none; }
+.profile-head { display: flex; align-items: center; gap: 12px; }
+.profile-head strong { display: block; font: 700 20px var(--font-head); color: var(--text); }
+.profile-head small { color: var(--muted); font-size: 13px; font-weight: 500; }
+.btn-stack { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.stat-head { display: flex; align-items: center; justify-content: space-between; }
+.card-padded { padding: 20px; }
+.section-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.section-head h2 { margin-bottom: 0; }
+.item .badge { align-self: center; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
 /* Messages */
 .alert { display: flex; gap: 10px; align-items: flex-start; border-radius: var(--radius-sm); padding: 12px 14px; font-size: 12px; background: var(--primary-soft); }

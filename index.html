@@ -1,1 +1,91 @@
 <!-- Owner: moazkassim | Issue: #7 -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sign in | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/login.css" />
+  </head>
+  <body class="login">
+    <section class="hero-panel" aria-label="Bright Campus overview">
+      <div class="brand">
+        <span class="brand-mark" data-icon="book"></span>
+        <span>Bright Campus</span>
+      </div>
+
+      <p class="kicker">YOUR DIGITAL CAMPUS</p>
+      <h1>A brighter way<br />to learn.</h1>
+      <p class="lead">Your courses, deadlines, and milestones, all in one place.</p>
+
+      <img src="assets/learner.png" alt="Student learning on a laptop atop an open book" />
+
+      <p class="foot">WINTER TERM 2026–27 &nbsp;/&nbsp; LEARN AT YOUR PACE</p>
+    </section>
+
+    <main class="sign-in">
+      <span class="badge">CAMPUS PORTAL</span>
+
+      <header>
+        <h1>Welcome back</h1>
+        <p>Sign in with the account provided by your campus.</p>
+      </header>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="name@brightcampus.edu"
+            required
+          />
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <span data-icon="lock"></span>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Enter your password"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="alert error" id="login-alert" role="alert" hidden></div>
+
+        <button class="btn" id="login-submit" type="submit">Sign in</button>
+      </form>
+
+      <section class="demo-section" aria-label="Explore a demo account">
+        <p class="demo-label">EXPLORE A DEMO ACCOUNT</p>
+        <div class="demo">
+          <button class="btn soft" type="button" data-demo-role="student">Student</button>
+          <button class="btn ghost" type="button" data-demo-role="admin">Admin</button>
+          <button class="btn ghost" type="button" data-demo-role="instructor">Instructor</button>
+          <button class="btn ghost" type="button" data-demo-role="ta">TA</button>
+        </div>
+
+
+      </section>
+
+      <p class="note">Accounts are invitation-only. Contact your campus administrator for help.</p>
+    </main>
+
+    <script type="module" src="js/pages/login.js"></script>
+  </body>
+</html>

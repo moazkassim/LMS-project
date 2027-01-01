@@ -36,6 +36,7 @@ const cancelBtn = document.getElementById("cancel-btn");
 
 let activeQuestionId = null;
 
+// Renders all student questions into the TA Q&A inbox list.
 function renderInbox() {
     questionsList.replaceChildren();
     questionsEmpty.hidden = QUESTIONS.length > 0;
@@ -55,6 +56,7 @@ function renderInbox() {
     }
 }
 
+// Returns to the inbox list view and optionally shows the "reply sent" alert.
 function showInbox(showSuccess) {
     activeQuestionId = null;
     replyView.hidden = true;
@@ -63,6 +65,7 @@ function showInbox(showSuccess) {
     document.title = showSuccess ? "Reply sent | Bright Campus" : "Q&A inbox | Bright Campus";
 }
 
+// Opens the reply form populated with the selected student's question.
 function openReplyView(question) {
     activeQuestionId = question.id;
     questionTitle.textContent = question.title;

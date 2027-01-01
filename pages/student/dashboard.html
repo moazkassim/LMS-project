@@ -14,10 +14,10 @@
   <link rel="stylesheet" href="../../css/student-dashboard.css" />
 </head>
 <body class="app">
-  <aside class="sidebar"></aside>
+  <aside class="sidebar" id="sidebar"></aside>
 
   <div class="main">
-    <header class="topbar"></header>
+    <header class="topbar" id="topbar"></header>
 
     <main class="content student-dashboard">
       <section class="hero">
@@ -94,7 +94,7 @@
           <section class="card">
             <h2 id="announcements-heading">Announcements</h2>
             <ul class="dash-list" id="announcement-list"></ul>
-            <a class="link list-foot" href="#announcement-list">
+            <a class="link list-foot" href="../notifications.html">
               <i class="fa-solid fa-arrow-right"></i>
               View notifications
             </a>
@@ -103,5 +103,8 @@
       </div>
     </main>
   </div>
+
+  <script type="module" src="../../js/core/layout.js"></script>
+  <script type="module" src="../../js/pages/student-dashboard.js"></script>
 </body>
 </html>

@@ -4,7 +4,13 @@
 
 <head>
     <meta charset="UTF-8" />
-    <title>Page name | Bright Campus</title>
+    <title>Exams | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="../../css/base.css" />
     <link rel="stylesheet" href="../../css/layout.css" />
     <link rel="stylesheet" href="../../css/components.css" />
@@ -19,13 +25,14 @@
                 <div class="eyebrow">Workspace</div>
                 <h1>Exams</h1>
                 <p>Create exams, review dates and manage question banks.</p>
-                <a class="btn" href="../instructor/new_exam/create_exam.html"><img src="../../assets/plus.svg"> New
-                    exam</a>
+                <a class="btn" href="./new_exam/create_exam.html">
+                    <img src="../../assets/plus.svg" alt="" />
+                    New exam
+                </a>
             </div>
 
             <div class="stack">
                 <div class="alert success" id="exam-saved-alert" hidden>
-
                     <div>
                         <strong>Exam saved</strong>
                         <span>The exam and questions are ready for review.</span>
@@ -40,11 +47,11 @@
                         </div>
                         <div class="row">
                             <button class="btn ghost" type="button" id="filter-exams">
-                                <img src="../../assets/gear icon.svg">
+                                <img src="../../assets/filter.svg" alt="" />
                                 Filter
                             </button>
                             <button class="btn ghost" type="button" id="sort-exams">
-                                <img src="../../assets/down icon.svg">
+                                <img src="../../assets/down.png" alt="" />
                                 Sort
                             </button>
                         </div>
@@ -60,14 +67,14 @@
                             </tr>
                         </thead>
                         <tbody id="exams-tbody">
-                            <tr data-href="./exam-editor.html">
-                                <td><a href="./exam-editor.html">Module 3 checkpoint</a></td>
+                            <tr data-href="./new_exam/multiple_choice.html">
+                                <td><a href="./new_exam/multiple_choice.html">Module 3 checkpoint</a></td>
                                 <td>Design Foundations</td>
                                 <td>20 min</td>
                                 <td>Open</td>
                             </tr>
-                            <tr data-href="./exam-editor.html">
-                                <td><a href="./exam-editor.html">Layout principles midterm</a></td>
+                            <tr data-href="./new_exam/multiple_choice.html">
+                                <td><a href="./new_exam/multiple_choice.html">Layout principles midterm</a></td>
                                 <td>Design Foundations</td>
                                 <td>35 min</td>
                                 <td>Closed</td>
@@ -83,7 +90,8 @@
             </div>
         </main>
     </div>
-    <script type="module" src="../../js/pages/role-name.js"></script>
+    <script type="module" src="../../js/core/layout.js"></script>
+    <script type="module" src="../../js/pages/instructor-exams.js"></script>
 </body>
 
 </html>

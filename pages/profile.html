@@ -1,1 +1,99 @@
 <!-- Owner: moazkassim | Issue: Profile and Access Denied -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Profile | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+  </head>
+  <body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+
+      <main class="content stack">
+        <header class="page-head">
+          <p class="eyebrow">YOUR ACCOUNT</p>
+          <h1 id="profile-page-title">Profile</h1>
+          <p id="profile-page-subtitle">Review account details and contact information.</p>
+        </header>
+
+        <div class="alert success" id="profile-alert" role="status" hidden></div>
+
+        <form class="card card-padded stack" id="profile-form" novalidate>
+          <div class="profile-head">
+            <span class="tile teal" data-icon="people"></span>
+            <div>
+              <strong id="profile-display-name">Maya Chen</strong>
+              <small id="profile-display-role">Student</small>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="profile-full-name">Full name</label>
+              <input id="profile-full-name" name="fullName" type="text" readonly required />
+            </div>
+
+            <div class="field">
+              <label for="profile-phone">Phone</label>
+              <input id="profile-phone" name="phone" type="tel" readonly />
+            </div>
+
+            <div class="field">
+              <label for="profile-email">Campus email · Read only</label>
+              <input id="profile-email" name="email" type="email" readonly />
+            </div>
+
+            <div class="field">
+              <label for="profile-role">Role · Read only</label>
+              <input id="profile-role" name="role" type="text" readonly />
+            </div>
+
+            <div class="field wide">
+              <label for="profile-image-url">Profile image URL</label>
+              <div class="input-wrap">
+                <span data-icon="file"></span>
+                <input id="profile-image-url" name="imageUrl" type="url" readonly />
+              </div>
+            </div>
+
+            <div class="field wide">
+              <label for="profile-contact">Contact information</label>
+              <input id="profile-contact" name="contact" type="text" readonly />
+            </div>
+          </div>
+
+          <div class="row" id="view-actions">
+            <button class="btn" id="edit-profile-btn" type="button">Edit profile</button>
+            <button class="btn ghost" id="profile-signout-btn" type="button">
+              <span data-icon="exit"></span>
+              <span>Sign out</span>
+            </button>
+          </div>
+
+          <div class="row" id="edit-actions" hidden>
+            <button class="btn" id="save-profile-btn" type="submit">Save changes</button>
+            <button class="btn ghost" id="cancel-edit-btn" type="button">Cancel</button>
+          </div>
+        </form>
+
+        <a class="link" href="denied.html">
+          <span data-icon="lock"></span>
+          <span>Access denied example</span>
+        </a>
+      </main>
+    </div>
+
+    <script type="module" src="../js/pages/profile.js"></script>
+  </body>
+</html>

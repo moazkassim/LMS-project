@@ -1,1 +1,77 @@
 <!-- Owner: Menna123mmm | Issue: #28 -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exams | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/layout.css" />
+    <link rel="stylesheet" href="../../css/components.css" />
+  </head>
+  <body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+
+      <main class="content">
+        <section id="student-exams-list" class="stack">
+          <header class="page-head">
+            <p class="eyebrow">ASSESSMENTS</p>
+            <h1>Exams</h1>
+            <p>Check availability, duration, and publication status.</p>
+          </header>
+
+          <div class="card card-padded">
+            <ul class="list-plain">
+              <li>
+                <a class="item" href="exams/2-Module3.html">
+                  <span class="tile" data-icon="clock"></span>
+                  <span class="text">
+                    <strong>Module 3 checkpoint</strong>
+                    <small>Design Foundations · Open through Jan 5 · 20 min</small>
+                  </span>
+                  <span class="badge">Available</span>
+                  <span data-icon="chev" data-icon-class="icon chevron"></span>
+                </a>
+              </li>
+
+              <li>
+                <a class="item" href="exams/3-layout_principle.html">
+                  <span class="tile" data-icon="file"></span>
+                  <span class="text">
+                    <strong>Layout principles midterm</strong>
+                    <small>Design Foundations · Attempted Dec 20</small>
+                  </span>
+                  <span class="badge success">Published</span>
+                  <span data-icon="chev" data-icon-class="icon chevron"></span>
+                </a>
+              </li>
+
+              <li>
+                <a class="item" href="exams/4-css_foundamental_quiz.html">
+                  <span class="tile" data-icon="clock"></span>
+                  <span class="text">
+                    <strong>CSS fundamentals quiz</strong>
+                    <small>Web Development · Attempted Dec 22</small>
+                  </span>
+                  <span class="badge warning">Awaiting publication</span>
+                  <span data-icon="chev" data-icon-class="icon chevron"></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="../../js/core/layout.js"></script>
+    <script type="module" src="../../js/pages/student-exams.js"></script>
+  </body>
+</html>

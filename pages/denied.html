@@ -1,1 +1,56 @@
 <!-- Owner: moazkassim | Issue: Profile and Access Denied -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Access denied | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+  </head>
+  <body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+
+      <main class="content stack">
+        <header class="page-head">
+          <p class="eyebrow">403 &nbsp;/&nbsp; RESTRICTED AREA</p>
+          <h1>Access denied</h1>
+          <p id="denied-subtitle">Your student role does not have access to this workspace.</p>
+        </header>
+
+        <section class="card card-padded stack" aria-label="Return to your workspace">
+          <div class="alert error" role="alert">
+            <span data-icon="lock"></span>
+            <div>
+              <strong>You don’t have permission</strong>
+              <p>Choose your own workspace or sign in as another demo role.</p>
+            </div>
+          </div>
+
+          <div class="btn-stack">
+            <a class="btn" id="back-dashboard-link" href="student/dashboard.html">
+              <span data-icon="home"></span>
+              <span>Back to dashboard</span>
+            </a>
+
+            <button class="btn ghost" id="switch-role-btn" type="button">
+              <span data-icon="exit"></span>
+              <span>Sign in as another role</span>
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="../js/pages/denied.js"></script>
+  </body>
+</html>

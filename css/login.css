@@ -6,11 +6,15 @@
 .hero-panel .kicker { margin-top: 70px; font-size: 11px; font-weight: 600; letter-spacing: 1px; }
 .hero-panel h1 { font-size: 60px; margin: 24px 0 16px; line-height: 1.2; }
 .hero-panel .lead { font-size: 18px; max-width: 360px; }
-.hero-panel img { display: block; margin: 30px 0 45px 80px; }
-.hero-panel .foot { font-size: 11px; font-weight: 700; }
-.sign-in { padding: 122px 112px; display: flex; flex-direction: column; gap: 14px; max-width: 730px; }
-.sign-in h1 { font-size: 44px; margin-top: 8px; }
+.hero-panel img { display: block; margin: 30px 0 45px 40px; max-width: 480px; width: 100%; height: auto; }
+.hero-panel .foot { font-size: 11px; font-weight: 700; letter-spacing: 1px; }
+.sign-in { padding: 122px 112px; display: flex; flex-direction: column; gap: 16px; max-width: 730px; }
+.sign-in h1 { font-size: 43px; margin-top: 4px; }
 .sign-in form { display: flex; flex-direction: column; gap: 18px; }
 .sign-in .btn { align-self: stretch; }
+.demo-section { display: flex; flex-direction: column; gap: 8px; }
+.demo-label { font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
 .demo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .demo .btn { align-self: stretch; }
+.state-links { display: flex; gap: 16px; align-items: center; }
+.sign-in .note { font-size: 14px; color: var(--muted); }
