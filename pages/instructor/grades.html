@@ -1,1 +1,90 @@
 <!-- Owner: Menna123mmm | Issue: #27 -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Grades | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/layout.css" />
+    <link rel="stylesheet" href="../../css/components.css" />
+</head>
+
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+        <main class="content">
+            <section class="stack">
+                <div class="page-head">
+                    <div class="eyebrow">WORKSPACE</div>
+                    <h1>Gradebook</h1>
+                    <p>Review scores before making them visible to students.</p>
+                    <a class="btn" href="./publish_grades.html">
+                        <img src="../../assets/plus.svg" alt="" />
+                        <span>Publish grades</span>
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="toolbar">
+                        <div class="field">
+                            <label for="search-records">Search</label>
+                            <input id="search-records" type="search" placeholder="Search records..." />
+                        </div>
+                        <div class="row">
+                            <button class="btn ghost" type="button">
+                                <img src="../../assets/filter.svg" alt="" />
+                                <div>Filter</div>
+                            </button>
+                            <button class="btn ghost" type="button">
+                                <img src="../../assets/down.png" alt="" />
+                                <div>Sort</div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Student ↑</th>
+                                <th scope="col">Assessment</th>
+                                <th scope="col">Score</th>
+                                <th scope="col">Visibility</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Maya Chen</td>
+                                <td>Hierarchy critique</td>
+                                <td>92/100</td>
+                                <td>Unpublished</td>
+                            </tr>
+                            <tr>
+                                <td>Elena Diaz</td>
+                                <td>Grid system exercise</td>
+                                <td>46/50</td>
+                                <td>Published</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="table-foot">
+                        <div>Showing 1–2 of 2</div>
+                        <div class="badge">Page 1 of 1</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script type="module" src="../../js/core/layout.js"></script>
+    <script type="module" src="../../js/pages/instructor-grades.js"></script>
+</body>
+
+</html>

@@ -15,10 +15,130 @@
     <link rel="stylesheet" href="../../css/admin.css">
 </head>
 <body class="app admin-dashboard">
-    <aside class="sidebar" id="sidebar"></aside>
+    <aside class="sidebar" id="sidebar" aria-label="Admin navigation">
+        <a class="brand" href="dashboard.html" aria-label="Bright Campus">
+            <span class="brand-mark">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+            </span>
+            <span>Bright Campus</span>
+        </a>
+
+        <div class="label">Workspace</div>
+
+        <nav aria-label="Admin pages">
+            <a class="active" href="dashboard.html" aria-current="page" title="Dashboard">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+                <span>Dashboard</span>
+            </a>
+            <a href="users.html" title="Users">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+                <span>Users</span>
+            </a>
+            <a href="categories.html" title="Categories">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                    <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                </svg>
+                <span>Categories</span>
+            </a>
+            <a href="courses.html" title="Courses">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+                <span>Courses</span>
+            </a>
+            <a href="enrollments.html" title="Enrollments">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Enrollments</span>
+            </a>
+            <a href="reports.html" title="Reports">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                </svg>
+                <span>Reports</span>
+            </a>
+            <a href="announcements.html" title="Announcements">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                    <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                </svg>
+                <span>Announcements</span>
+            </a>
+            <a href="backup.html" title="Backup &amp; restore">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <line x1="4" y1="21" x2="4" y2="14"></line>
+                    <line x1="4" y1="10" x2="4" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12" y2="3"></line>
+                    <line x1="20" y1="21" x2="20" y2="16"></line>
+                    <line x1="20" y1="12" x2="20" y2="3"></line>
+                    <line x1="1" y1="14" x2="7" y2="14"></line>
+                    <line x1="9" y1="8" x2="15" y2="8"></line>
+                    <line x1="17" y1="16" x2="23" y2="16"></line>
+                </svg>
+                <span>Backup &amp; restore</span>
+            </a>
+        </nav>
+
+        <div class="term">
+            <small>WINTER TERM</small>
+            2026–27 semester
+        </div>
+
+        <a class="signout" href="../../index.html" title="Sign out">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                <polyline points="16 17 21 12 16 7"></polyline>
+                <line x1="21" y1="12" x2="9" y2="12"></line>
+            </svg>
+            <span>Sign out</span>
+        </a>
+    </aside>
 
     <div class="main">
-        <header class="topbar" id="topbar"></header>
+        <header class="topbar" id="topbar">
+            <button class="menu-toggle" type="button" aria-label="Toggle sidebar" aria-expanded="true">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <strong>Dashboard</strong>
+            <span class="badge role">Admin</span>
+            <a class="round" href="../notifications.html" aria-label="Notifications" title="Notifications">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                    <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                </svg>
+            </a>
+            <a class="round avatar" href="../profile.html" aria-label="Profile" title="Profile">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+            </a>
+        </header>
 
         <main class="content">
 
@@ -159,6 +279,7 @@
         </main>
     </div>
 
+    <script type="module" src="../../js/core/layout.js"></script>
     <script type="module" src="../../js/pages/admin-dashboard.js"></script>
 </body>
 </html>

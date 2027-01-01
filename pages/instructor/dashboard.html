@@ -1,1 +1,170 @@
 <!-- Owner: Menna123mmm | Issue: #24 -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Dashboard | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/layout.css" />
+    <link rel="stylesheet" href="../../css/components.css" />
+</head>
+
+<body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+        <header class="topbar" id="topbar"></header>
+        <main class="content">
+            <div class="page-head">
+                <div class="eyebrow">Winter Term / Instructor Space</div>
+                <h1>Your teaching workspace</h1>
+                <p>
+                    Good morning, Leah. Keep courses moving and give students timely feedback.
+                </p>
+            </div>
+
+            <div class="stack">
+                <section class="grid cols-4" aria-label="Overview statistics">
+                    <a class="card stat" href="./course-builder.html">
+                        <div class="row between">
+                            <span class="tile">
+                                <img src="../../assets/book.svg" alt="" />
+                            </span>
+                        </div>
+                        <b>3</b>
+                        <strong>Assigned courses</strong>
+                        <small id="stat-courses-meta">2 published · 1 in preparation</small>
+                    </a>
+
+                    <a class="card stat" href="./assignments.html">
+                        <div class="row between">
+                            <span class="tile coral">
+                                <img src="../../assets/icons/file icon.svg" alt="" />
+                            </span>
+                        </div>
+                        <b>12</b>
+                        <strong>Pending grading</strong>
+                        <small>5 due for review this week</small>
+                    </a>
+
+                    <a class="card stat" href="./progress.html">
+                        <div class="row between">
+                            <span class="tile teal" aria-hidden="true">
+                                <img src="../../assets/icons/chart icon.svg" alt="" />
+                            </span>
+                        </div>
+                        <b>68%</b>
+                        <strong>Average progress</strong>
+                        <small>Across 46 enrolled students</small>
+                    </a>
+
+                    <a class="card stat" href="./questions.html">
+                        <div class="row between">
+                            <div class="tile amber">
+                                <img src="../../assets/comment.svg" alt="" />
+                            </div>
+                        </div>
+                        <b>4</b>
+                        <strong>Open questions</strong>
+                        <small>2 arrived today</small>
+                    </a>
+                </section>
+
+                <div class="grid cols-2">
+                    <section class="card">
+                        <h2>Assigned courses</h2>
+                        <div>
+                            <a class="item" href="./course-builder.html">
+                                <div class="tile">
+                                    <img src="../../assets/icons/file icon.svg" alt="" />
+                                </div>
+                                <div class="text">
+                                    <strong>Design Foundations</strong>
+                                    <small>26 students · 3 modules</small>
+                                </div>
+                                <span class="badge success">Published</span>
+                            </a>
+
+                            <a class="item" href="./course-builder.html">
+                                <span class="tile" aria-hidden="true">
+                                    <img src="../../assets/icons/file icon.svg" alt="" />
+                                </span>
+                                <div class="text">
+                                    <strong>User Research Studio</strong>
+                                    <small>20 students · 4 modules</small>
+                                </div>
+                                <div class="badge success">Published</div>
+                            </a>
+                        </div>
+                    </section>
+
+                    <section class="card" aria-labelledby="grading-queue-heading">
+                        <h2 id="grading-queue-heading">Grading queue</h2>
+                        <div>
+                            <a class="item" href="./assignments.html">
+                                <span class="tile" aria-hidden="true">
+                                    <img src="../../assets/icons/file icon.svg" alt="" />
+                                </span>
+                                <div class="text">
+                                    <strong>Hierarchy critique</strong>
+                                    <small>Maya Chen · Dec 23</small>
+                                </div>
+                                <span class="badge warning">Pending</span>
+                            </a>
+
+                            <a class="item" href="./assignments.html">
+                                <span class="tile" aria-hidden="true">
+                                    <img src="../../assets/icons/file icon.svg" alt="" />
+                                </span>
+                                <div class="text">
+                                    <strong>Grid system exercise</strong>
+                                    <small>Elena Diaz · Dec 20</small>
+                                </div>
+                                <span class="badge warning">Pending</span>
+                            </a>
+                        </div>
+                    </section>
+                </div>
+
+                <section class="card">
+                    <h2>Completed lessons this week</h2>
+                    <div>
+                        <div class="bar-row">
+                            <div>Design Foundations</div>
+                            <div class="progress">
+                                <i style="--value: 40%"></i>
+                            </div>
+                            <b>24</b>
+                        </div>
+
+                        <div class="bar-row">
+                            <span>User Research Studio</span>
+                            <div class="progress">
+                                <i style="--value: 30%"></i>
+                            </div>
+                            <b>18</b>
+                        </div>
+
+                        <div class="bar-row">
+                            <span>Interaction Design Lab</span>
+                            <div class="progress">
+                                <i style="--value: 10%"></i>
+                            </div>
+                            <b>6</b>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="../../js/core/layout.js"></script>
+    <script type="module" src="../../js/pages/instructor-dashboard.js"></script>
+</body>
+
+</html>

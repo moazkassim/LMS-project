@@ -1,1 +1,101 @@
 <!-- Owner: Amiirahesham | Issue: Course Q&A -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Questions | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/layout.css" />
+    <link rel="stylesheet" href="../../css/components.css" />
+  </head>
+  <body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+
+      <main class="content stack">
+        <section id="questions-inbox-view" class="stack">
+          <header class="page-head">
+            <p class="eyebrow">COURSE Q&amp;A</p>
+            <h1>Student questions</h1>
+            <p>Reply to questions from your assigned courses.</p>
+          </header>
+
+          <div class="alert success" id="reply-sent-alert" role="status" hidden></div>
+
+          <section class="card card-padded" aria-label="Questions inbox">
+            <h2>Questions inbox</h2>
+
+            <ul class="list-plain" id="instructor-questions-list">
+              <li>
+                <button class="item" type="button" data-id="qna-1">
+                  <span class="tile" data-icon="chat"></span>
+                  <span class="text">
+                    <strong>How do I choose a primary action?</strong>
+                    <small>Maya Chen · Visual hierarchy</small>
+                  </span>
+                  <span class="badge">New</span>
+                  <span data-icon="chev" data-icon-class="icon chevron"></span>
+                </button>
+              </li>
+
+              <li>
+                <button class="item" type="button" data-id="qna-2">
+                  <span class="tile" data-icon="chat"></span>
+                  <span class="text">
+                    <strong>Can we use an interview script template?</strong>
+                    <small>Avery Morgan · Research studio</small>
+                  </span>
+                  <span data-icon="chev" data-icon-class="icon chevron"></span>
+                </button>
+              </li>
+            </ul>
+          </section>
+        </section>
+
+        <section id="question-reply-view" class="stack" hidden>
+          <button class="link back-link" id="back-to-questions-btn" type="button">Back</button>
+
+          <header class="page-head">
+            <p class="eyebrow">COURSE Q&amp;A</p>
+            <h1 id="reply-question-title">How do I choose a primary action?</h1>
+            <p id="reply-question-meta">Maya Chen · Visual hierarchy</p>
+          </header>
+
+          <form class="stack" id="instructor-reply-form" novalidate>
+            <section class="card card-padded stack">
+              <h2>Your reply</h2>
+              <div class="field">
+                <label for="instructor-reply-text">Reply</label>
+                <textarea
+                  id="instructor-reply-text"
+                  name="reply"
+                  placeholder="Start with the action that best supports the learner’s immediate goal."
+                  required
+                ></textarea>
+              </div>
+            </section>
+
+            <div class="row">
+              <button class="btn" type="submit">
+                <span data-icon="check"></span>
+                <span>Send reply</span>
+              </button>
+              <button class="btn ghost" id="cancel-reply-btn" type="button">Cancel</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="../../js/core/layout.js"></script>
+    <script type="module" src="../../js/pages/instructor-questions.js"></script>
+  </body>
+</html>

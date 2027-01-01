@@ -1,1 +1,98 @@
 <!-- Owner: Amiirahesham | Issue: TA Report Issue -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Report an issue | Bright Campus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/base.css" />
+    <link rel="stylesheet" href="../../css/layout.css" />
+    <link rel="stylesheet" href="../../css/components.css" />
+    <link rel="stylesheet" href="../../css/ta.css" />
+  </head>
+  <body class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+
+      <main class="content stack">
+        <a class="link back-link" href="dashboard.html">Back</a>
+
+        <header class="page-head">
+          <p class="eyebrow">STUDENT SUPPORT</p>
+          <h1>Report an issue to the instructor</h1>
+          <p>Share a specific concern so the instructor can follow up.</p>
+        </header>
+
+        <div class="alert success" id="issue-alert" role="status" hidden></div>
+
+        <form class="stack" id="issue-form" novalidate>
+          <section class="card card-padded stack">
+            <h2>Issue details</h2>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="issue-student">Student</label>
+                <select id="issue-student" name="studentId" required>
+                  <option value="u-stu-3" selected>Avery Morgan</option>
+                  <option value="u-stu-1">Maya Chen</option>
+                  <option value="u-stu-2">Elena Diaz</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="issue-course">Course</label>
+                <select id="issue-course" name="courseId" required>
+                  <option value="crs-design-101" selected>Design Foundations</option>
+                  <option value="crs-research-101">User Research Studio</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="issue-type">Issue type</label>
+                <select id="issue-type" name="type" required>
+                  <option value="Inactivity" selected>Inactivity</option>
+                  <option value="Missing submission">Missing submission</option>
+                  <option value="Needs extra support">Needs extra support</option>
+                  <option value="Technical access">Technical access</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="issue-instructor">Send to</label>
+                <input id="issue-instructor" name="instructor" type="text" value="Leah Brooks" readonly />
+              </div>
+
+              <div class="field wide">
+                <label for="issue-notes">Notes</label>
+                <textarea
+                  id="issue-notes"
+                  name="notes"
+                  placeholder="Describe the concern so the instructor can follow up."
+                  required
+                >Avery has been inactive for nine days and has not submitted the latest assignment.</textarea>
+              </div>
+            </div>
+          </section>
+
+          <div class="row">
+            <button class="btn" id="send-issue-btn" type="submit">
+              <span data-icon="check"></span>
+              <span>Send issue report</span>
+            </button>
+            <a class="btn ghost" href="dashboard.html">Cancel</a>
+          </div>
+        </form>
+      </main>
+    </div>
+
+    <script type="module" src="../../js/core/layout.js"></script>
+    <script type="module" src="../../js/pages/ta-report.js"></script>
+  </body>
+</html>
