@@ -1,3 +1,7 @@
+import AdminService from "../services/AdminService.js";
+
+const adminService=new AdminService();
+
 const createUserForm=document.querySelector("#createUserForm");
 
 const userName=document.querySelector("#user_name");
@@ -23,7 +27,7 @@ function handleCreateUser(e){
         fullName:userName.value.trim(),
         email:userEmail.value.trim().toLowerCase(),
         role:userRole.value,
-        isActive:userStatus.value=="true"
+        isActive:userStatus.value==="true"
     }
 
     if(!userData.fullName || !userData.email || !userData.role || userStatus.value==""){
@@ -31,7 +35,16 @@ function handleCreateUser(e){
         return;
     }
 
-    showMessage("Form data collected successfully.","success");
+    try{
+        adminService.createUser(userData);
+        showMessage("Form data collected successfully.","success");
+        createUserForm.reset();
+        window.location.href = "./users.html";
+
+    }catch(error){
+        showMessage(error.message,"error");
+    }
+
 
     console.log(userData);
 }

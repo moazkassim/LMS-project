@@ -1,34 +1,6 @@
-const demoUsers = [
-    {
-        id: "1",
-        name: "Maya Chen",
-        role: "Student",
-        email: "maya.chen@brightcampus.edu",
-        status: "Active"
-    },
-    {
-        id: "2",
-        name: "Leah Brooks",
-        role: "Instructor",
-        email: "leah.brooks@brightcampus.edu",
-        status: "Active"
-    },
-    {
-        id: "3",
-        name: "Noah Patel",
-        role: "Teaching Assistant",
-        email: "noah.patel@brightcampus.edu",
-        status: "Active"
-    },
-    {
-        id: "4",
-        name: "Jordan Reed",
-        role: "Student",
-        email: "jordan.reed@brightcampus.edu",
-        status: "Inactive"
-    }
-];
+import AdminService from "../services/AdminService.js";
 
+const adminService=new AdminService();
 
 const usersTable=document.querySelector("#usersTable");
 const userSearch=document.querySelector("#userSearch");
@@ -40,7 +12,17 @@ const roleFilter=document.querySelector("#roleFilter");
 const sortSelect=document.querySelector("#sortSelect");
 
 
-let users=[...demoUsers];
+let users=adminService.getAllUsers() || [];
+
+function getRoleName(role){
+    const roles={
+        student:"Student",
+        instructor:"Instructor",
+        ta:"Teaching Assistant",
+        admin:"Admin"
+    }
+    return roles[role] || role
+}
 
 function displayAllUsers(usersRender){
     usersTable.innerHTML = "";
@@ -49,16 +31,16 @@ function displayAllUsers(usersRender){
         const row=document.createElement("tr");
 
         const nameCell=document.createElement("td");
-        nameCell.textContent=user.name;
+        nameCell.textContent =user.fullName;
         
         const roleCell=document.createElement("td");
-        roleCell.textContent=user.role;
+        roleCell.textContent=getRoleName(user.role);
 
         const emailCell=document.createElement("td");
         emailCell.textContent=user.email;
 
         const statusCell=document.createElement("td");
-        statusCell.textContent=user.status;
+        statusCell.textContent=user.isActive?"Active":"Inactive";
 
         row.append(nameCell,roleCell,emailCell,statusCell);
 
@@ -74,7 +56,7 @@ function applyFilters(){
     const searchValue=userSearch.value.trim().toLowerCase();
 
     const result=users.filter(user=>{
-        const matchSearch=user.name.toLocaleLowerCase().includes(searchValue)||
+        const matchSearch=user.fullName.toLowerCase().includes(searchValue)||
         user.email.toLocaleLowerCase().includes(searchValue);
 
         const matchRole=roleFilter.value==="all" || user.role===roleFilter.value;
@@ -84,9 +66,9 @@ function applyFilters(){
 
     result.sort((a,b)=>{
         if(sortSelect.value==="asc"){
-            return a.name.localeCompare(b.name);
+            return a.fullName.localeCompare(b.fullName);
         }
-        return b.name.localeCompare(a.name);
+        return b.fullName.localeCompare(a.fullName);
     })
     displayAllUsers(result);
 }
