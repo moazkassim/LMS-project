@@ -1,1 +1,107 @@
 <!-- Owner: 0xM0na | Issue: #18 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | Bright Campus</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="../../css/base.css" />
+  <link rel="stylesheet" href="../../css/layout.css" />
+  <link rel="stylesheet" href="../../css/components.css" />
+  <link rel="stylesheet" href="../../css/student.css" />
+  <link rel="stylesheet" href="../../css/student-dashboard.css" />
+</head>
+<body class="app">
+  <aside class="sidebar"></aside>
+
+  <div class="main">
+    <header class="topbar"></header>
+
+    <main class="content student-dashboard">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Winter term / Student space</p>
+          <h1 id="welcome-heading">Good morning, <span id="student-name"></span>.</h1>
+          <p>A little progress every day adds up.</p>
+          <a class="btn" href="#continue-learning">
+            <i class="fa-regular fa-circle-play"></i>
+            Continue learning
+          </a>
+        </div>
+        <img src="../../assets/learner.png" alt="Student studying with a laptop on an open book" />
+      </section>
+
+      <div class="grid with-aside">
+        <div class="stack">
+          <section id="continue-learning">
+            <div class="row between section-head">
+              <h2 id="continue-heading">Continue learning</h2>
+              <a class="link" href="my-courses.html">
+                <i class="fa-solid fa-arrow-right"></i>
+                My courses
+              </a>
+            </div>
+
+            <article class="card stack continue-card">
+              <div class="row between">
+                <div class="row">
+                  <span class="tile">
+                    <i class="fa-solid fa-book-open"></i>
+                  </span>
+                  <div>
+                    <strong id="active-course-name"></strong>
+                    <small class="muted-text" id="active-course-lesson"></small>
+                  </div>
+                </div>
+                <span class="ring" id="active-course-progress"></span>
+              </div>
+
+              <div class="progress" id="active-course-bar">
+                <i></i>
+              </div>
+
+              <div class="row between">
+                <small class="muted-text" id="active-course-summary"></small>
+                <a class="btn" href="lesson.html">
+                  <i class="fa-solid fa-arrow-right"></i>
+                  Resume lesson
+                </a>
+              </div>
+            </article>
+          </section>
+
+          <section>
+            <div class="row between section-head">
+              <h2 id="shelf-heading">Your course shelf</h2>
+              <a class="link" href="catalog.html">
+                <i class="fa-solid fa-arrow-right"></i>
+                Browse catalog
+              </a>
+            </div>
+
+            <div class="grid cols-2" id="course-shelf"></div>
+          </section>
+        </div>
+
+        <aside class="stack">
+          <section class="card">
+            <h2 id="deadlines-heading">Upcoming deadlines</h2>
+            <ul class="dash-list" id="deadline-list"></ul>
+          </section>
+
+          <section class="card">
+            <h2 id="announcements-heading">Announcements</h2>
+            <ul class="dash-list" id="announcement-list"></ul>
+            <a class="link list-foot" href="#announcement-list">
+              <i class="fa-solid fa-arrow-right"></i>
+              View notifications
+            </a>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

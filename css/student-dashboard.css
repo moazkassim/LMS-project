@@ -1,0 +1,44 @@
+/* Student Dashboard page-specific styles */
+.student-dashboard .section-head {
+  margin-bottom: 12px;
+}
+
+.student-dashboard .continue-card strong {
+  display: block;
+  font-size: 15px;
+}
+
+.student-dashboard .muted-text {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.student-dashboard .course .eyebrow {
+  margin-bottom: 0;
+}
+
+.student-dashboard .course .progress-text {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.student-dashboard .dash-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.student-dashboard .dash-list .item:hover {
+  background: var(--bg);
+  border-radius: var(--radius-sm);
+}
+
+.student-dashboard .chevron {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.student-dashboard .list-foot {
+  margin-top: 10px;
+}
