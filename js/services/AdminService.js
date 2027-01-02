@@ -85,13 +85,62 @@ class AdminService {
         })
     }
 
+    hasAcademicRecords(userId){
+        const enrollments=StorageManager.getAll("enrollments")||[];
+        const progress=StorageManager.getAll("progress")||[];
+        const submissions=StorageManager.getAll("submissions")||[];
+        const attempts=StorageManager.getAll("attempts")||[];
+        const questions=StorageManager.getAll("questions")||[];
+        const issues=StorageManager.getAll("issues")||[];
+        const courses=StorageManager.getAll("courses")||[];
+
+        return(
+            enrollments.some(record=>record.studentId===userId)||
+            progress.some(record=>record.studentId===userId)||
+            submissions.some(record=>record.studentId===userId)||
+            attempts.some(record=>record.studentId===userId)||
+            questions.some(record=>record.studentId===userId||record.repliedBy===userId)||
+            issues.some(record=>record.studentId===userId || record.taId===userId)||
+            courses.some(record=>record.instructorId===userId || record.taIds?.includes(userId))
+
+        );
+
+    }
+
     // Delete or deactivate user
     deleteUser(userId) {
+        const user=this.getUserById(userId);
+        if(!user){
+            throw new Error("User not found");
+        }
+
+        const hasRecords=this.hasAcademicRecords(userId);
+
+        if(hasRecords){
+            StorageManager.updateById(STORAGE_KEYS.USERS,userId,{isActive:false});
+            return {
+                type:"deactivated",
+                message:"This user cannot be permanently deleted because they have academic records. The account has been deactivated instead"
+            }
+        }
+
+        StorageManager.deleteById(STORAGE_KEYS.USERS,userId);
+
+        return{
+            type:"deleted",
+            message:"User deleted successfully"
+        }
 
     }
 
     // Activate or deactivate user
     toggleUserStatus(userId) {
+        const user=this.getUserById(userId);
+        if(!user){
+            throw new Error("User not found");
+        }
+
+        return StorageManager.updateById(STORAGE_KEYS.USERS,userId,{isActive:!user.isActive});
 
     }
 }

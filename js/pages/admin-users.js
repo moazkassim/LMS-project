@@ -17,13 +17,22 @@ const currentPage=document.querySelector("#currentPage");
 
 const successMessage=document.querySelector("#successMessage");
 const params=new URLSearchParams(location.search);
-if(params.get("success")==="updated"){
+const messages={
+    updated:"Account updated successfully.",
+    deleted:"Account deleted successfully.",
+    deactivated:"Account deactivated successfully.",
+    activated:"Account activated successfully."
+}
+
+const successType=params.get("success");
+if(messages[successType]){
+    successMessage.textContent=messages[successType];
     successMessage.hidden=false;
     successMessage.style.marginBottom="20px";
      setTimeout(() => {
         successMessage.hidden = true;
-        window.history.replaceState({}, "", location.pathname);
     }, 2000);
+    window.history.replaceState({}, "", location.pathname);
 }
 
 

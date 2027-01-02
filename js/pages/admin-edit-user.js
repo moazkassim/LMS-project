@@ -10,6 +10,10 @@ const userStatus=document.querySelector("#user_status");
 
 const formMessage=document.querySelector("#formMessage");
 
+const activateUserBtn=document.querySelector("#activateUserBtn");
+const deactivateUserBtn=document.querySelector("#deactivateUserBtn");
+const deleteUserBtn=document.querySelector("#deleteUserBtn");
+
 
 const params=new URLSearchParams(location.search);
 const id=params.get("id");
@@ -18,6 +22,60 @@ function showMessage(message,type){
     formMessage.textContent=message;
     formMessage.className=`alert ${type}`;
     formMessage.hidden=false;
+}
+
+
+function handleDeleteUser(){
+    const confirmed=confirm("Are you sure you want to delete this user");
+    if(!confirmed) return;
+
+    try{
+        const result=adminService.deleteUser(id);
+        if(result.type==="deactivated"){
+            showMessage(result.message, "error");
+
+            setTimeout(() => {
+                window.location.href = "./users.html?success=deactivated";
+            }, 2500);
+        }else{
+             window.location.href ="./users.html?success=deleted";
+        }
+
+    }catch(error){
+        showMessage(error.message,"error");
+    }
+}
+
+function handleActivateUser(){
+    try{
+        const user=adminService.getUserById(id);
+    if(!user) {
+        throw new Error("User not found");
+    }
+    if(!user.isActive){
+        adminService.toggleUserStatus(id);
+    }
+
+    window.location.href="./users.html?success=activated";
+    }catch(error){
+        showMessage(error.message,"error");
+    }
+}
+
+function handleDeactivateUser(){
+    try{
+        const user=adminService.getUserById(id);
+    if(!user) {
+        throw new Error("User not found");
+    }
+    if(user.isActive){
+        adminService.toggleUserStatus(id);
+    }
+
+    window.location.href="./users.html?success=deactivated";
+    }catch(error){
+        showMessage(error.message,"error");
+    }
 }
 
 function loadUserData(){
@@ -60,3 +118,7 @@ function handleEditUser(e){
 }
 loadUserData();
 editUserForm.addEventListener("submit",handleEditUser);
+
+deleteUserBtn.addEventListener("click",handleDeleteUser);
+activateUserBtn.addEventListener("click",handleActivateUser);
+deactivateUserBtn.addEventListener("click",handleDeactivateUser);
