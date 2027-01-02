@@ -28,8 +28,9 @@
                 <h1>Edit course</h1>
                 <p>Add catalog information, dates and teaching permissions.</p>
             </div>
+             <p id="formMessage" hidden></p>
 
-            <form class="stack">
+            <form class="stack" id="editCourseForm">
                 <section class="card stack">
                     <h3>Course information</h3>
                     <div class="form-grid">
@@ -41,11 +42,8 @@
 
                         <div class="field">
                             <label for="category">Category</label>
-                            <select id="category" name="category" required>
+                            <select id="category" name="categoryId" required>
                                 <option value="">Select Category</option>
-                                <option value="design">Design</option>
-                                <option value="programming">Programming</option>
-                                <option value="business">Business</option>
                             </select>
                         </div>
 
@@ -64,19 +62,14 @@
 
                         <div class="field">
                             <label for="instructor">Instructor</label>
-                            <select id="instructor" name="instructor">
+                            <select id="instructor" name="instructorId">
                                 <option value="">Select Instructor</option>
-                                <option value="leah">Leah Brooks</option>
-                                <option value="john">John Smith</option>
                             </select>
                         </div>
 
                         <div class="field">
                             <label for="assistant">Teaching assistants</label>
-                            <select id="assistant" name="assistant">
-                                <option value="">Select assistant</option>
-                                <option value="noah">Noah Patel</option>
-                                <option value="sara">Sara Ahmed</option>
+                            <select id="assistant" name="taIds" multiple size="1">
                             </select>
                         </div>
 
@@ -92,19 +85,19 @@
 
                         <div class="field">
                             <label for="start-date">Start date</label>
-                            <input type="date" id="start-date" name="start-date">
+                            <input type="date" id="start-date" name="startDate">
                         </div>
 
                         <div class="field">
                             <label for="end-date">End date</label>
-                            <input type="date" id="end-date" name="end-date">
+                            <input type="date" id="end-date" name="endDate">
                         </div>
 
                         <div class="field wide">
                             <label for="permission">TA grading permission</label>
-                            <select id="permission" name="permission">
-                                <option value="off">Off - Feedback only</option>
-                                <option value="on">Enable - TAs my propose grades</option>
+                            <select id="permission" name="taCanGrade">
+                                <option value="false">Off - Feedback only</option>
+                                <option value="true">Enable - TAs my propose grades</option>
                             </select>
                         </div>
 
@@ -120,12 +113,13 @@
                     <a href="courses.html" class="btn ghost">Cancel</a>
                 </div>
                 <div class="row">
-                    <button type="submit" class="btn soft">
-                        Publish Course
-                    </button>
-                    <button type="submit" class="btn ghost">
-                        Unpublish Course
-                    </button>
+                    <a href="publish-course.html" id="publishCourseLink" class="btn soft" >
+                        Publish course
+                    </a>
+
+                    <a href="unpublish-course.html" id="unpublishCourseLink" class="btn ghost" >
+                        Unpublish course
+                    </a>
 
                 </div>
             </form>
@@ -133,5 +127,6 @@
         </main>
     </div>
     <script type="module" src="../../js/core/layout.js"></script>
+    <script type="module" src="../../js/pages/admin-edit-course.js"></script>
 </body>
 </html>

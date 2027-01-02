@@ -33,7 +33,7 @@
                 </div>
             </div>
 
-            <form class="stack">
+            <form class="stack" id="editUserForm">
                 <section class="card stack">
                     <h3>Account details</h3>
                     <div class="form-grid">
@@ -53,23 +53,25 @@
                         <div class="field">
                             <label for="user_role">Role</label>
                             <select id="user_role" name="user_role"  required>
-                                <option value=""  disabled>Select role</option>
-                                <option value="student">Student</option>
-                                <option value="instructor">Instructor</option>
-                                <option value="teaching_assistant">Teaching assistant</option>
+                            <option value="" selected disabled>Select role</option>
+                            <option value="admin">Admin</option>
+                            <option value="student">Student</option>
+                            <option value="instructor">Instructor</option>
+                            <option value="ta">Teaching Assistant</option>
                             </select>
                         </div>
                         <div class="field">
                             <label for="user_status">Account Access</label>
                             <select id="user_status" name="user_status" required>
-                                <option value="" disabled>Select Access</option>
-                                <option value="active">Active</option>
-                                <option value="inactive">Inactive</option>
+                                <option value="" selected disabled>Select Access</option>
+                                <option value="true">Active</option>
+                                <option value="false">Inactive</option>
                             </select>
                         </div>
 
                     </div>
                 </section>
+                <p id="formMessage" class="alert" hidden></p>
 
                 <div class="row">
                     <button type="submit" class="btn">
@@ -80,14 +82,23 @@
                     <a href="users.html" class="btn ghost">Cancel</a>
                 </div>
                 <div class="row">                     
-                     <button type="button" class="btn ghost">Activate user</button>
-                     <button type="button"  class="btn soft">Deactivate user</button>
-                    <button type="button" class="btn danger">Delete user</button>
+                     <button type="button" class="btn ghost" id="activateUserBtn">
+                    Activate user
+                </button>
+
+                <button type="button" class="btn soft" id="deactivateUserBtn">
+                    Deactivate user
+                </button>
+
+                <button type="button" class="btn danger" id="deleteUserBtn">
+                    Delete user
+                </button>
                 </div>
             </form>
 
         </main>
     </div>
     <script type="module" src="../../js/core/layout.js"></script>
+    <script type="module" src="../../js/pages/admin-edit-user.js"></script>
 </body>
 </html>
