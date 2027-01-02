@@ -1,3 +1,7 @@
+import { Guard } from "../core/Guard.js";
+
+Guard.requireRole("admin");
+
 import AdminService from "../services/AdminService.js";
 const adminService=new AdminService();
 
