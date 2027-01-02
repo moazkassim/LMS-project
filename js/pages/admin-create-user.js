@@ -37,16 +37,15 @@ function handleCreateUser(e){
 
     try{
         adminService.createUser(userData);
-        showMessage("Form data collected successfully.","success");
         createUserForm.reset();
-        window.location.href = "./users.html";
+        window.location.href = "./users.html?success=created";
 
     }catch(error){
         showMessage(error.message,"error");
     }
 
 
-    console.log(userData);
+   
 }
 
 createUserForm.addEventListener("submit",handleCreateUser);

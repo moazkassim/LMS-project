@@ -32,7 +32,7 @@ function handleDeleteUser(){
     try{
         const result=adminService.deleteUser(id);
         if(result.type==="deactivated"){
-            showMessage(result.message, "error");
+            showMessage(result.message, "warning");
 
             setTimeout(() => {
                 window.location.href = "./users.html?success=deactivated";

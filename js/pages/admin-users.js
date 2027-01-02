@@ -18,6 +18,7 @@ const currentPage=document.querySelector("#currentPage");
 const successMessage=document.querySelector("#successMessage");
 const params=new URLSearchParams(location.search);
 const messages={
+    created: "User created successfully.",
     updated:"Account updated successfully.",
     deleted:"Account deleted successfully.",
     deactivated:"Account deactivated successfully.",
@@ -25,6 +26,7 @@ const messages={
 }
 
 const successType=params.get("success");
+
 if(messages[successType]){
     successMessage.textContent=messages[successType];
     successMessage.hidden=false;
