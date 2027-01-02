@@ -26,9 +26,11 @@ if (currentUser) {
     const params = new URLSearchParams(location.search);
 
     const messages = {
-        created: "Course created successfully.",
-        updated: "Course updated successfully.",
-        deleted: "Course deleted successfully."
+           created: "Course created successfully.",
+            updated: "Course updated successfully.",
+            deleted: "Course deleted successfully.",
+            published: "Course published successfully.",
+            unpublished: "Course unpublished successfully."
     };
 
     const successType = params.get("success");
